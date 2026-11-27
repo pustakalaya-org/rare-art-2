@@ -1,0 +1,668 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-2/rare-art-2/lib-natureanddevelo01atkigoog-text/chapter-xli-some-principles-of-plant-breeding.html">
+<link rel="prev" href="chapter-xl-some-principles-of-plant-evolution.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ae312417b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>41. CHAPTER XLI. SOME PRINCIPLES OF PLANT BREEDING. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#411-chapter-xli-some-principles-of-plant-breeding" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+41. CHAPTER XLI. SOME PRINCIPLES OF PLANT BREEDING.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The dance of Śiva; fourteen Indian essays (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-growth-and-work-of-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. GROWTH AND WORK OF PLANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-growth-of-root-and-stem.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III. GROWTH OF ROOT AND STEM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-types-and-kinds-of-stems.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI. TYPES AND KINDS OF STEMS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-winter-condition-of-shoots-and-buds.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. WINTER CONDITION OF SHOOTS AND BUDS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-leaves-their-form-and-movement.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX. LEAVES, THEIR FORM AND MOVEMENT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-leaves-their-structure-and-modifications.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X. LEAVES, THEIR STRUCTURE AND MODIFICATIONS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-work-of-the-leaves.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI. WORK OF THE LEAVES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-work-of-leaves-concluded.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII. WORK OF LEAVES (Concluded).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-some-special-aspects-of-nutrition-of-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV. SOME SPECIAL ASPECTS OF NUTRITION OF PLANTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-nutrition-of-parasites-and-saprophytes.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV. NUTRITION OF PARASITES AND SAPROPHYTES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-flowers-their-structure-and-kinds.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI. FLOWERS, THEIR STRUCTURE AND KINDS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-flowers-their-structure-and-kinds-concluded.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII. FLOWERS, THEIR STRUCTURE AND KINDS (Concluded).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-methods-of-pollination.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII. METHODS OF POLLINATION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-fertilization-and-development-of-the-seed.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX. FERTILIZATION AND DEVELOPMENT OF THE SEED.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx-the-fruit.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX. THE FRUIT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi-seed-dispersal.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI. SEED DISPERSAL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-general-morphology-and-classification-of-plant.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. PART II. GENERAL MORPHOLOGY AND CLASSIFICATION OF PLANT KINGDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii-algae.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XXIII. ALGAE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv-algae-continued.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER XXIV. ALGAE (Continued).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv-bacteria.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER XXV. BACTERIA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvi-fungi.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CHAPTER XXVI. FUNGI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvii-fungi-continued.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CHAPTER XXVII. FUNGI (Continued).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxviii-fungi-continued.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CHAPTER XXVIII. FUNGI (Continued)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxix-fungi-concluded.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CHAPTER XXIX. FUNGI (Concluded).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxx-liverworts-hepaticae.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CHAPTER XXX. LIVERWORTS (HEPATICAE).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxi-mosses-muscinae.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CHAPTER XXXI. MOSSES (MUSCINAE).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxii-ferns-class-filicinae.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. CHAPTER XXXII. FERNS (CLASS FILICINAE).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiii-other-fern-like-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. CHAPTER XXXIII. OTHER FERN-LIKE PLANTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiv-the-gymnosperms.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. CHAPTER XXXIV. THE GYMNOSPERMS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxv-angiosperms.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. CHAPTER XXXV. ANGIOSPERMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxvi-economic-or-useful-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CHAPTER XXXVI. ECONOMIC OR USEFUL PLANTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxvii-relation-of-plants-to-environment.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. CHAPTER XXXVII. RELATION OF PLANTS TO ENVIRONMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxviii-migration-and-distribution-of-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. CHAPTER XXXVIII. MIGRATION AND DISTRIBUTION OF PLANTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxix-plant-societies.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. CHAPTER XXXIX. PLANT SOCIETIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xl-some-principles-of-plant-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. CHAPTER XL. SOME PRINCIPLES OF PLANT EVOLUTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+41. CHAPTER XLI. SOME PRINCIPLES OF PLANT BREEDING.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-xli-some-principles-of-plant-breeding.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+41. CHAPTER XLI. SOME PRINCIPLES OF PLANT BREEDING.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#411-chapter-xli-some-principles-of-plant-breeding" class="md-nav__link">
+<span class="md-ellipsis">
+41.1 CHAPTER XLI. SOME PRINCIPLES OF PLANT BREEDING.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#411-chapter-xli-some-principles-of-plant-breeding" class="md-nav__link">
+<span class="md-ellipsis">
+41.1 CHAPTER XLI. SOME PRINCIPLES OF PLANT BREEDING.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-41-chapter-xli-some-principles-of-plant-breeding">Chapter 41: CHAPTER XLI. SOME PRINCIPLES OF PLANT BREEDING.<a class="headerlink" href="#chapter-41-chapter-xli-some-principles-of-plant-breeding" title="Permanent link">&para;</a></h1>
+<h2 id="411-chapter-xli-some-principles-of-plant-breeding">41.1 CHAPTER XLI. SOME PRINCIPLES OF PLANT BREEDING.<a class="headerlink" href="#411-chapter-xli-some-principles-of-plant-breeding" title="Permanent link">&para;</a></h2>
+<p>CHAPTER XLI.</p>
+<p>SOME PRINCIPLES OF PLANT BREEDING.</p>
+<p>648. Object of plant breeding. — ^Plant breeding has for its object the improvement of cultivated varieties of plants, the selection and improvement of promising wild plants, and the production of new and better varieties. Its success is dependent to some extent on a knowledge of the laws and factors of evolution, as well as on an intelligent analysis and handling of the materials. The factors are the same as those operating in nature on wild plants, but in many points artificial methods are introduced to replace the natural methods operating in the world at larjge. In this way progress is more rapid because favorable conditions can be provided, a better food supply can be furnished, competition can be removed, variation can be amplified, and an intelligent selection can fix upon those characters of greatest value for the purpose in view, and quickly eliminate the undesirable forms. Two principal lines of plant breeding might be mentioned here. First, the improvement of existing species or varieties in one or several directions, in order to obtain the highest percentage in content of certain desirable substances, as starch content, sugar content, oil content, protein content, etc. This results in the production of what are called races. Such races can onfy be maintained by continued selection in breeding, otherwise they rapidly deteriorate. Second, the production of entirely new forms of plants, in the nature of varieties, subvarieties, subspecies, or physiological species, forms which are different from the parent by the posses* sbn of certain characters not shown by the parent L THE IMPROVEMENT OF EXISTING VARIETIES. 640. Cultivated races of plants. — Until recent years plant breeders have given their attention chiefly to the' production of varieties which differed from each other in regard to form, color, productivity, etc. In recent years increasing attention has been given to improving existing varieties in the direction of increasing the percentage of certain constituent substances in the commercial plant product. For example, increase in the percentage of sugar in the sugar beet and sugar cane; increase in the percentage of protein in com and wheat, of oil in com, etc. Since these cannot well be distinguished as varieties, there is a tendency to apply the term race to highly developed and selected variations of this kind. There are great variations in the percentages of these constituent substances in plant products. By selecting the seed (or cuttings, grafts, etc., from those propagated by asexual methods) from individuals of a good variety which yield the highest percentage in the desired constituent (of course having regard to the proper physical conformation of the plant), planting this and selecting again from the individuals among the offspring of the selected ones, and repeating this for several years, a high standard of excellence can be attained. With these races the process of selection and good cultivation must continue year after year, otherwise deterioration results. The percentage of the desired constituent is determined either by chemical or ^physical analysis. Seed com (Indian com or maize) can be selected by a physical analysis. The proportion of starch in the grain is inverse to the proportion of gluten or the size of the embryo. A section of the grain (paragraph 11 and fig. 14) will show to the eye the proportion of these constituents to each other. When the white starchy portion in the center is limited, the hard outer glutenbearing portion will be greater. If one is selecting for protein content, grains are chosen which have a small starch content, since the homy layer containing gluten (a protein substance) and the embryo (containing protein) are both inverse in bulk to that of the starch. Com, thenefore, can be selected so as to develop two races, one for protein and oil, and one for starch. In Illinois, where a great deal of attention is given to breeding com, the oil content has been raised from between 4-5 per cent to 7 per cent, and in other races has been reduced to 2 per cent. The grains of com on a single ear all have nearly the same percentage of a given constituent. A few kernels then can be examined on different ears, and from the ear giving the highest percentage of the desired constituent the remaining kernels can be planted. The product from this seed can be subjected to a similar selection, and so on each year until the high standard of excellence or the desired hereditary percentage is reached. The kernels from each ear are sown in separate rows or patches so that the crop from the different ears can be compared. Thereafter the process must be continued for the purpose of growing seed in order to keep the race up to the high standard. This is true in all selection as has been pointed out above. At this point seedsmen can continue the selection and furnish seed to the growers, or the grower can each year raise his own seed. A race of com with high starch content is better for feeding hogs, since a firmer and better quality of bacon is produced than from com with a high oil content. Glucose is manufactured from the starch, but manufacturers of glucose from com prefer a com having a high percentage of protein and oil, since in the process of separating the starch from the kernels, the by-products, pTC&gt;tein and oil (from the homy layer and embryo) are cheaply obtained and sold for a good price. Therefore they would be glad to pay a higher price for a race of com containing a high percentagie of oil and protein even though the percentage of starch weie reduced. A company which manufactures glucose could afford to pay five cents more per bushel for com containing one pound more of oil. For the 50,000,000 bushels which this company use annually this would mean &#36;2,500,000 more than for the same amount of a common race of com. 650. In connection with breeding for these constituents com should be bred for physical perfection, which includes length and circumference of ear, shape of ear and cob, number of kernels in a row and number of rows, size and shape of kernels, weight and color of grain and cob. White com meal is preferred by some for domestic use and is almost exclusively used in the south; some in the north and northwest prefer the yellow meal. This preference in some cases is probably due to custom. Attention should also be given to developing in harmony with this an all round good plant, and to yield per acre. In every field of common com there are stalks which do not bear ripe ears, i.e., are " barren." These often produce more pollen than fertile plants and exercise a great influence in pollinating the fertile ears. In selection all such stalks should be removed before the pollen matures in order that this character may not be carried over into the seed. Races are bred which produce a single large ear on a stalk. These are more valuable when com is husked by hand. When it is husked by machinery to feed to cattle, races with several small ears to each stalk are preferred. Races and varieties are also bred which are more suitable to soil or climatic conditions, and varieties have been developed which range from the tropics to the Lake Superior region. 651. In Minnesota wheats have been bred to increase the number of bushels per acre, the famous " Minnesota No. 169 " producing three to five bushels more per acre than the ordinary wheats. When grown largely over the state it showed an average yield of 18 per cent over the common wheats. The gradual development of these improved races of dififerent cultivated plants and their general cultivation in place of the common sorts will add many millions of dollars to the value of our crops with no additional cost in the production.</p>
+<p>n. THE PRODUCTION OF NEW VARIETIES. 652. Variation increased by cultivationi by better food supply and by crossing. — It is well known that cultivation and an increased food supply make plants more variable than they are in the wild state. The plant breeder seizes upon this and then selects the most promising forms. By crossing different varieties with the promising ones, or by crossing closely related species the offspring is made more variable, which gives a wider range to select from and makes possible, by this wider range of variation, forms which are more productive and of better quality and of a hardier nature. The crossing is brought about by artificial pollination since the parents can be selected for definite purposes, one parent possessing one desirable quality and the other parent another desirable quality, with the result that these two qualities can often be combined. This improved form can then be crossed with another possessing another desirable quality. The hybrid or " cross " is often crossed again with one of its parents, which often induces greater variability and also often gives greater fertility. This furnishes a greater number of variations to select from. 653. Artificial pollination. — ^The artificial pollination is accomplished in the following way. Before the flower is open the stamens are removed from one parent, and if the stigma of the pistil is not ready for the reception of the pollen the flowers are covered with paper bags to exclude insects which might introduce pollen from an undesirable parent. One must be sure that the stamens are removed before they begin shedding their pollen. The pollen is sometimes shed before the flower is open. A little examination of a few flowers will show when the operation of emasculation^ as the removal of the stamens is called, should be performed. Some open the flower and with forceps or a hook pull off the stamens, but a better method practiced by some is to cut away the calyx, corolla and stamens near the receptacle with a small pair of scissors. The emasculated flower is then covered with a paper bag which is gathered and tied closely to the branch at the neck in order to shut out insects, until the stigma reaches the receptive stage, or until the pollen is ready. When the pollen is ripe it is gathered in a small receptacle. If one wishes to be very careful to have the pollen free from that of other individuals or variety, as is necessary in careful experimental work, the male flower should be covered with a paper bag before it opens. The pollen is applied in various ways according to the necessities of the case. In large operations it is often applied by the fingers. In other cases with a camePs-hair brush, but this is objectionable in smaller operations and where one is pollinating several different varieties, for there is danger of pollen adhering to the brush when the next variety is taken up. Some use a pointed scalpel made by inserting the head of a pin. in a small stick and pounding the pointed end into a thin blade. After the pollen is applied to the stigma the flower is again covered with the paper bag, until the receptive stage of the stigma is passed. In some cases bags of gauze are used which exclude the insects, and in case the fruit or seed is laige enough it is caught and saved, in case, at maturity, the fruit or seed should fall before being harvested by hand. In some cases thousands of these seeds are obtained and planted in order to have as wide a range of variation as possible to select from. 654. Selection in plant breeding. — Artificial selection, that is selection by man, here merely replaces natural selection. Plant breeding by artificial selection has long been practiced by man, so long that we do not even know the origin of some of our most important domesticated plants to say nothing of the early history of their development and improvement. The practice began with man in his savage state. It is only during recent years that civilized man has kept any record of the origin of new forms, and many of these have so far departed from any feral species at present known that we cannot now trace the history, nor in some cases determine what species might have been the parent of the form now in cultivation. The origin of some is known while that of others is a matter of conjecture. The origin of many of the more recent introductions is comparatively well known, and the pedigree of some has been quite accurately kept. As soon as savage man began to apply the principle of selection and cultivation even on a crude scale, the fruits, grains and vegetables which formerly he collected from feral plants became more productive, larger and of better quality. Experience and a growing insight into the laws of evolution brought vastly improved methods, until now wonderful results are obtained. The science of plant breeding is still much of it in an experimental stage, but in some directions definite ends can be planned and worked for with more or less certainty of success, though in a majority of cases the length of time needed to attain the desired result and the degree of success remains, and will probably always remain, an unknown quantity. Studies of experimental evolution will make the way more and more clear in the future, just as the increased knowledge of the laws of variation, adaptation, heredity, etc., gives plant breeders to-day greater success than was ever attained before. 655. Severity in selection.— ^From the many thousands a few, the most promising, are selected. This weeding-out process of the undesirable forms, or " rogues " as they are termed, is often called *' rogueing." The thousands of plants which some plant breeders discard, in order to select only the very few of the highest quality, sometimes seems like ruthless destruction, but it is this rigorous system of selection which brings the highest success. One might paraphrase the old adage of ** spare the rod and spoil the child " by saying, " spare the rogue and spoil the breed,*' The flowers from the offspring of these selected hybrids are protected from cross pollination, and seeds are again planted until the desired quality in fruit (color, flavor, size, period of maturity, shipping quality, vigor, hardiness, etc.) is obtained. In the case of plants which require several years of growth from the seed before fruit and seed is obtained (as in the case of apples, pears, peaches, plums, etc.), the time of the experiment can be shortened by grafting the seedling shoot on a mature stock. If the fruit is not satisfactory in all respects the process must be continued. When the desired results are obtained it is then necessary to fix the variety. When the variety can only be propagated by seed this must be done by continued selection. Some varieties will remain quite constant from the seed from the first, and it is then only necessary to continue good cultivation and selection of seed from the most productive plants which ha'e the other desirable qualities. The cereals for example must be propagated from the seed. 656. Selection and fixing of varieties for special purposes.— ^Varieties are selected and propagated for various purposes, as for color of flour, high percentage of gluten, or oil, or starch, etc. Sugar beets are selected for productivity and high percentage of sugar. It is noteworthy that in all cases when a variety has been bred to a high state of excellence, continued selection of seed from the best must be followed up continuously, otherwise the variety will deteriorate, since even with the best and most highly bred varieties variation continues. The variety is not fixed by selection so that it cannot change. By selection man can intensify the desired character and increase the frequency with which it occurs. He can do no more. If selection were not continued, the varieties would gradually deteriorate since in the case of those where cross pollination took place the variety would gradually sink to the level of the average. This average would give varieties still lower than the lowest of the highly bred variety which would tend to a still lower average level. The same result would also finally be reached in the case of those varieties which were self-pollinated if selection were not continued. Selection should also be made in the light of correlated variation. For example, the selection of the largest ears of com which could be found in a field would not necessarily give the best results. The largest ears borne on the best stalks, and in some cases on stalks where there is more than one ear, give better results; also ears with the highest percentage of grain in proportion to cob. But recent experiments show that the best method is selection from an area which gives the highest yield per acre. In the case of plants which can be propagated asexually, variation in the desired variety can be lessened and the character more permanently fixed by asexual methods of propa-<sup id="fnref:p485-1"><a class="footnote-ref" href="#fn:p485-1">1</a></sup><sup id="fnref:p485-2"><a class="footnote-ref" href="#fn:p485-2">2</a></sup> budding as in the peach, by layering as in the case of raspberries and blackberries, by ofifsets as in the case of strawberries, etc., or by root stocks, tubers, bulbs, etc., in the case of many other plants. 657. Difficulty sometimes encountered in fixing desirable viuieties. — It sometimes happens as a result of crossing that the resulting hybrids and their progeny are so variable and continue to be so that no desirable type or variety can be fixed. It runs out or changes in each succeeding generation. This is especially the case in certain crosses of squashes, as Bailey has shown. In a cross between a summer yellow crook-neck and a white bush scallop, a squash of great excellence was obtained which com&gt; bined the merits of summer and winter squashes, attractive in form, habit, size and color. It was a most promising type. The seeds of the finest squash in this plant were saved and planted. Only two or three plants from this seed were almost like the parent, the rest being very different, altogether there being one hundred and ten different kinds '' distinct enough to be named and recognized." The flowers of one of these plants were infertile to their own pollen, and as the plants were slightly different, cross pollination was resorted to. A few fruits were developed and the seeds of these were planted the following year. " Not one seed produced a squash like the parent." 658. Objects in developing new varieties. — ^There are many useful ends toward which the plant breeder works. Some of these have already been mentioned as greater productivity, increase of the desired product as percentage of flour, gluten, oil, starch, etc. ; in fruits, improvement of flavor, color, texture, varieties for home consumption, for keeping or shipping qualities, etc. ; in fibers, length, strength, fineness or coarseness. So there is the development of varieties suited to different dimates. the best eztremei since that possesses the highest standard of the desired quality. Sometimes, however, there may be an undesirable quality which must be gotten rid of or decreased. Selection proceeds then to develop a high standard of extremes in desirable qualities and a low standard 6L extremes in the undesirable qualities if they cannot be entirdy gotten rid of. Indian com is a good example of this. Originally a subtropical plant it is now cultivated over a wide range of the north temperate zone, with varieties of low stature which mature in six to eight weeks in the northern latitudes. A very important object in plant breeding, and one which should not be overlooked, is the harmonious development of all parts, the general form and constitution of the plant, in order that these auxiliary characters which contribute to the well being of the plant as a whole, which bring the greatest returns in proportion to the cost of production, as ease of cultivation and handling, conformity to soil and climatic conditions, resistance to disease, etc., may be present. Breeding for varieties which are resistant to disease is one of the most recent efforts of the plant breeder. Its success is based on the same natural laws which make possible the improvement of varieties in many other directions, viz., variation and selection. Plants vary in their disease-resisting qualities just as animals do. It is rare that one finds all of the plants in a given locality equally subject to a fungus disease. The resistant individuals are selected to propagate from, either by seed or by asexual means according to the case in hand. This process of selection is continued for several years, weeding out those which are susceptible to attack until resistant varieties are obtained. Some success has already been obtained in this direction in the case of rust-* resisting varieties of wheat, and in varieties of cotton, clover, etc., which are resistant to certain of the diseases common to them. It is not to be expected that complete resistance to disease in plants will be attained by plant breeding of disease-resistant varieties, because variation cannot be eliminated. Some individuals will be more susceptible than others and will now and then become diseased, the percentage varying with the variations in external and cultural conditions as well as with the persistence and intelligence with which the selection is continued. Disease-resistant varieties, like other varieties, depend on continued selection for the maintenance of a high standard of excellence. e59. ^^ Breaking the type " in plant breeding.— When the plant breeder undertakes to improve a variety, or devebp new ones, if it does not already present great variation among the individuals it is necessary to bring it into a variable state. The plant may vary only with reference to percentages of a desirable quality of product. In this case continued selection would only maintain a high degree of excellence in this respect. It may be desirable to develop a different variety which may possess this same quality in a higher state of excellence or to work for newqualities. If the variety to be experimented on is a comparatively stable type it is first necessary to get it out of this state of stability, otherwise no satisfactory improvement could be made. It is necessary to " break the type," as plant breeders say. This may be done in one of several ways according to conditions. Methods much employed are: first, by cross pollination of closely related varieties; second, by cross pollination of a variety with its species; third, by cross pollination of closely related species. The hybrids from these crosses are likely to show greater variation than either of the parent forms. The type may often be still farther broken, or greater variation may often be induced, fourth, by crossing the hybrid with one or both of its parents. Variation is resorted to because the greater the range vS variation the greater chance there is of obtaining the desired qualities among the individuals. Variation can also be induced 'in other ways. It is well known that when feral plants are taken into cultivation and given better food, and competition is largely removed, the plants tend to vary, and often this variation extends over a wide range. So when plants are introduced in new localities where the conditions are different, variation often is the result. This fact is often taken advantage of and leads to a fifth principle according to which the type can be broken, namely, by securing seed from a different locality. This seed from a distant locality when planted side by side with seed of plants which in their own locality are quite stable and show h'ttie variation, often produces plants which are very variable and thus affords a wide range for the selection of varieties which can be still farther improved by selection. This is often combined with a sixth method, that of crossing individuals of the same variety which come from widely diflferent localities. For example, seed of a given variety obtained from a distant locality is planted in a given locality where the same variety is stable. The breeder cross-pollinates these with the individuals of the same variety in his own locality, which is apt to induce still greater variation. 660. A definite purpose in crossing. — ^The plant breeder usually works for a definite purpose in view. Sometimes it is possible to predict results, i.e., to form an idea, or a picture, several years in advance, of the shape and quality of the plant product desired. For example, seedsmen have on several occasions described to plant breeders the character and quality of a wholly new variety of beans which they believed would possess especial commercial merit. The plant breeder was asked how long it would take to breed this variety, and being told that it could be produced in about three years, the seedsman advertised the seed in advance of the existence of the variety. It is rare, however, that the breeder can work with such precision as to determine the time at which the desired result can be obtained except in dealing with varieties whose variations in different directions are already known to him, and by knowing the variations and plasticity of his material he can select during several years for this one result. 661. Work for one thing at a time. — ^The experience of most breeders leads them to work for one thing at a time, since if the breeder selects his plants for several qualities, progress towards excellence in one direction is impeded and often defeated because of some antagonism in the strain he is working on between some of the qualities he is striving to develop. When the desired excellence is reached in regard to one quality, plants possessing this quality are then bred for another quality. If certain of the desired qualities cannot be obtained from this variety by selection, it is then crossed with some closely reFated variety possessing this character and selection is again resorted to until the plant and productivity as a whole has been brought to the highest state of excellence, or the state of excellence desired. Selection may be carried too far in certain directions, when it will be necessary to breed back to the best state, as was the case with a variety of walnuts bred by Burbank. He was breeding for a nut with a thin shell. He succeeded so far as to produce a nut with a shell so thin that the birds could break through it and eat the meat It was then necessary to breed back a thicker shell, at the same time retaining the other good qualities of the nut and the general vigor of the tree. 663. Crossing different species for the production of new varieties. — ^Where species not too distantly related possess certain characters which it is desired to bring into one variety, they are often crossed for this purpose with excellent results, but some plant breeders advise against the crossing of species as a rule. Some of the reasons for not crossing species arc that the hybrids of species are apt to be sterile or at least to possess a high percentage of sterility. The more distantly related the species crossed, the greater, in general, will be the percentage of sterility. Thus little or no seed is obtained which makes the propagation of the new variety unprofitable if it is to be propagated from the seed. If a valuable variety is obtained in this way which has a low percentage of fertility, the percentage of fertility can often be improved by crossing the hybrid with one of its parents. On the other hand hybrids of varieties are apt to possess a high percentage of fertility. Crossing of species, if they are not closely related, is apt to be more or less guess work,' and in the large number of cases does not lead to success. Now and then, however, very valuable varieties are obtained in this way. 663. Relation of HendePs law to plant breeding.*— Because of the approximate precision with which the hybrids, which follow Mendel's law, come out with dominant and recessive characters, it has been thought by some it would be possible to predict the nature of varieties or hybrids which one could obtain by the crossing of closely related species or varieties. In cxx&gt;ss* ing varieties differing in respect only to one characteTi which<sup id="fnref:p490-1"><a class="footnote-ref" href="#fn:p490-1">3</a></sup> hybridize according to Mendel's law, nothing would be gained because only two forms are obtained, which are exactly like the parents (paragraph 646). These are called monohybrids. In crossing varieties which differ in respect to two characters which behave according to Mendel's law, dihybrids are produced and four combinations are possible, resulting in successive generations in four different varieties which breed true, two of them like the parents and two new varieties. For example, in crossing the blue-flowered thorn apple, or jimson weed, with the whitefiowered smooth one, besides the two parent forms, two new ones are obtained, a blue-flowered smooth one and a white-flowered thorny one. So in the case of three different unit characters in the parents eight combinations are possible, two of them like the parent and six new ones. In these cases it is possible to predict m advance the new forms which can be obtained and selection can be made from them. Very important results have in fact been obtained recently by Biffen of Cambridge University in England. The wheat commonly grown in England is a soft wheat, i.e., with a high percentage of starch and low protein content, but it also produces a large yield. He worked to develop a variety of wheat having a high protein content, with the high productivity of the English wheat, and also which would be free from the disease known as rust. He found by experimental work that these and some other characters behaved as unit characters in Mendelian fashion (paragraph 646), as follows: Having cropping quality dominant to poor cropping quality. Glutinous wheat (high per cent protein) dominant to starchy wheat Rusty plants dominant to resistant plants. Early wheat dominant to late. Red grain dominant to white. Rough chaff dominant to smooth. Bearded wheat dominant to bald. Stiff stems dominant to weak. By crossing in various combinations he was able to produce a variety of wheat possessing the heavy cropping qualities and good &#36;traw of the English wheat, the high protein content of a foreign wheat, and resistance to the rust* 664. Varieties are continually changing. — ^It is a matter of common observation on the part of horticulturists and others that many of the new varieties put upon the market in a few years are so greatly changed, that they no longer resemble the variety as it was originally known and described. In fact several diflFerent new varieties may arise from it in different sections of the country without any effort on the part of the cultivators to develop them, and still they may all go by the name of the original new variety. This is due to several causes. First, the variety, although in general breeding true, is variable. Second, when cultivated in different localities where climatic, soil and food conditions are different, variations are introduced in different directions. Third, the growers, while not attempting to breed new varieties, unconsciously pursue a method which would lead to the production of new varieties. In the selection of seed it is taken from the best plants or from the best fruit. Naturally the ideals of different persons would be different and so their selection would lead in the direction of forming new variations in a few years. 666. Records. — ^It is very important that one engaged in plant breeding should keep a careful and accurate record of their work so that the pedigree of the races and varieties may be well known. For methods of keeping records reference should be made to some work on plant breeding (see Bailey's Plant Breeding, 4th edition, 1906). Note. — The plant breeding by the United States Department of Agriculture is concerned with the improvement of the cotton staple, citrous fruits, apples, pineapples, oats, tobacco, etc. * See Punnet, R. C, Applied Heredity, Harper's Monthly, December, 1908.</p>
+<p><em>Scan pages 478–492 of the <a href="https://archive.org/details/natureanddevelo01atkigoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p485-1">
+<p>gation,* as by grafting in the case of apples, pears, etc., by&#160;<a class="footnote-backref" href="#fnref:p485-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p485-2">
+<p>This is sometimes called asexual multiplication of extremes* When a variety from which it is desired to select has reached a high state of fluctuating variation, it is the extremes of variation which are selected, and usually&#160;<a class="footnote-backref" href="#fnref:p485-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p490-1">
+<p>For special assignment.&#160;<a class="footnote-backref" href="#fnref:p490-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xl-some-principles-of-plant-evolution.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 40. CHAPTER XL. SOME PRINCIPLES OF PLANT EVOLUTION.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+40. CHAPTER XL. SOME PRINCIPLES OF PLANT EVOLUTION.
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
