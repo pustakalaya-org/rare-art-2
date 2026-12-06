@@ -1,0 +1,633 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-2/rare-art-2/lib-templearchitecture-text/temple-architecture.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b949a627fd"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Temple Architecture - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-temple-architecture" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Temple Architecture
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Temple Architecture (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Temple Architecture
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="temple-architecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Temple Architecture
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-temple-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Temple Architecture
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-temple-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Temple Architecture
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-temple-architecture">Chapter 1: Temple Architecture<a class="headerlink" href="#chapter-1-temple-architecture" title="Permanent link">&para;</a></h1>
+<h2 id="11-temple-architecture">1.1 Temple Architecture<a class="headerlink" href="#11-temple-architecture" title="Permanent link">&para;</a></h2>
+<p>THE SILPA-SASTRAS</p>
+<p>F. H. GRAVELY, pase.</p>
+<p>AND</p>
+<p>T. N. RAMACHANDRAN, ma.</p>
+<p>Government Museum, Madras</p>
+<p>New Series-—General Section, Vol. l/l, Pt. 7</p>
+<p>MADRAS</p>
+<p>PRINTED BY THE SUPERINTENDENT, GOVERNMENT PRESS</p>
+<p>1934 Parcs, 2 rupee THE THREE MAIN STYLES OF TEMPLE</p>
+<p>ARCHITECTURE RECOGNIZED BY</p>
+<p>THE SILPA-SASTRAS</p>
+<p>F. H. GRAVELY, p.se.</p>
+<p>AND</p>
+<p>T. N. RAMACHANDRAN, m.a.</p>
+<p>Government Museum, Madras</p>
+<p>(Published—October 1934)</p>
+<p>THE THREE MAIN STYLES OF TEMPLE</p>
+<p>ARCHITECTURE RECOGNIZED BY</p>
+<p>THE SILPA-SASTRAS.</p>
+<p>By F. H. GRAVELY, D.SC, AND T. N. RAMACHANDRAN, M.A.,</p>
+<p>Government Museum, Madras.</p>
+<p>The object of this paper is to correct, in the light of literal translations of the original texts, the current identification of the Nayara, Vésara and Dravida styles of temple architecture. As what has been called Nagara by recent authors proves to be really Vesara, we have had to consider at some length the real identity of the Nagara style; and this has necessitated the inclusion of a brief account of the development and affinities of early Chalukyan and other temples with square sikhara.</p>
+<p>Asummary of our conclusions is given on pp. 22-26.</p>
+<p>On p. 302 of his “Dictionary of Hindu Architecture” P. K. Acharya says with reference to the Suprabhedagama “ According to this Agama the buildings of the Nagara style are quadrangular from the base to the top; those of the Dravida style are octagonal from the neck to the top; and those of the Vésara style are round from the neck to the top. Apparently the lower part of the buildings of the two latter styles is quadrangular.” * These definitions can only have been intended as brief and convenient indications of<sup id="fnref:p3-1"><a class="footnote-ref" href="#fn:p3-1">1</a></sup> the different styles, not as descriptions of them; and it is clear that they must all refer to the vimdna tower over the shrine, often being inapplicable to other parts of the building. At the time when they were probably formulated this tower was always the most conspicuous part of a temple even in the Dravida style, in the later phases only of which special prominence is given to the gopuram instead." And in the original text the vimana is actually specified as the structure referred to in the Dravida definition, though this is not indicated in Acharya’s translation.</p>
+<p>As a convenient indication of style the definition of Dravida is admirable; but that of Vésara indicates no less clearly the northern style of vimana with its circular @malaka form of sikhara above the neck, to which the term Nagara has unfortunately been generally applied by modern writers.</p>
+<p>And here, as we have to make frequent use of it, we must point out that the current use of the term §ikhara for the whole of a particular kind of tower is also incorrect, Sikhara means literally “that which bears the sikha”, Sikh@ meaning either a flame or an upright tuft of hair, from which szkhara comes to mean “head”. The tower overa shrine is usually surmounted by some form of sikhara or head, bearing a stiipi or finial, sometimes called a sikha or flame; but the tower itself is a vimana, whatever its shape, not a Sikhara.</p>
+<p>The identification of Nagara with the northern or Indo-Aryan style, as it has also been called, seems to have resulted from Ram Raz’s account of the most complete and probably the earliest of the Silpa Sastras, the Mdanasdra*. On page 49 of his “Essay on the Architecture of the Hindus” we read “ A quadrangular temple is called nagara, an octagonal dravid’ha and a circular vesara”, with nothing to indicate that this applies only to the part above the neck, that is to say to the sikhara—an omission which makes a serious difference and, in the case of Dravida at least, definitely renders the definition inapplicable.</p>
+<p>The passage on which Ram Raz’s statement is based is found on pages 299-300 of P. K. Acharya’s “ Dictionary of Hindu Architecture”, where its meaning is given as “ The Nagara style is distinguished by its quadrangular shape, the Vesara by its round shape, and the Dravida by its octagonal or hexagonal shape.” When, however, we turn<sup id="fnref:p4-1"><a class="footnote-ref" href="#fn:p4-1">2</a></sup> to the Sanskrit text’ as given in Acharya’s ‘ Manasara—Sanskrit text with Critical Notes” we find fuller definitions the import of which, though at first sight somewhat obscure, is not difficult to recognize when they are considered in relation to the types of building known to have been in vogue when they were compiled. The relevant section may be literally translated as follows :—</p>
+<p>The shape of the part consisting of neck, etc., up to sikhara is square or rectangular or two-cornered or circular from the bottom to the stupi. It is endowed with three, two or even one stupis. That which is quadrangular is called Nagara. That in which the extremity of the bottom has a circular shape, or is an elongated circle,—[? by studying it intelligently]</p>
+<p>it is from the neck onwards to stupi two-cornered, [namely] in front of the circle two-cornered—is called Vesari. That which from the extremity of the bottom to the stupi is octagonal or hexagonal, or even has its extremity elongated, its base below the neck two-cornered and the upper part as narrated above, is what is called Dravida; it has one flame over an even-number-cornered sikhara but has three flames over an elongated one.<sup id="fnref:p5-1"><a class="footnote-ref" href="#fn:p5-1">3</a></sup><sup id="fnref:p5-2"><a class="footnote-ref" href="#fn:p5-2">4</a></sup><sup id="fnref:p5-3"><a class="footnote-ref" href="#fn:p5-3">5</a></sup><sup id="fnref:p5-4"><a class="footnote-ref" href="#fn:p5-4">6</a></sup><sup id="fnref:p5-5"><a class="footnote-ref" href="#fn:p5-5">7</a></sup><sup id="fnref:p5-6"><a class="footnote-ref" href="#fn:p5-6">8</a></sup><sup id="fnref:p5-7"><a class="footnote-ref" href="#fn:p5-7">9</a></sup><sup id="fnref:p5-8"><a class="footnote-ref" href="#fn:p5-8">10</a></sup><sup id="fnref:p5-9"><a class="footnote-ref" href="#fn:p5-9">11</a></sup><sup id="fnref:p5-10"><a class="footnote-ref" href="#fn:p5-10">12</a></sup></p>
+<p>This not only confirms the Suprabhedagama statement that the shapes mentioned are characteristic of the crowning portion of the building and not, in the case of Vesara and Dravida, of the building as a whole, but further introduces in the case of both these styles a third form of building, elongated, with two corners at one end, the other end being circular in the Vesara style, but apparently octagonal or hexagonal in the Dravida. The descriptions of this form of building are very confused; but it seems to us that they must refer to apsidal buildings, modelled on the same lines as the Buddhist chaitya hall, such as have been made from very early times in various parts of the country, though so far as we know the apse is always of circular form even in Dravida examples. Such vimanas seem always, however, to have been much less frequent than those built on a quadrangular base, and the author of the Suprabhedagama omits all reference to them.</p>
+<p>It is thus clear that the Manasara and Suprabhedagama agree in their definitions of the three styles of normal, z.e., more or less square based, vimanas and that the northern style with its sikhara in the form of a circular dmalaka must be identified with the Vesara and not with the Nagara style. Before going on to the identification of the Nagara style a further text may be considered.</p>
+<p>The age of the Manasara is given by Acharya as probably about 500-700 A.D.; and as it can hardly have been compiled before the buildings it describes were erected it can only be from the later part of this period unless the structures which preceded surviving buildings were practically identical with them in form. The Suprabhedagama is somewhat later. Nearly a thousand years later still, in the latter part of the sixteenth century’ , a compendium of the Silpa- -Sastras was prepared under the title Silparatna by Sri Kumara, under instructions from King Devandrayana of Ambalappuzha in Travancore. Literally translated the passage defining the three styles? reads as follows :—</p>
+<p>50. . . . Now the shape is narrated.</p>
+<p>51. That dwelling is called Nagara which is constructed two-cornered from bottom to sikhara. Dravida is constructed from bottom to sikhara six-[or] eight-cornered. Vesara is beautifully circular from<sup id="fnref:p6-1"><a class="footnote-ref" href="#fn:p6-1">13</a></sup><sup id="fnref:p6-2"><a class="footnote-ref" href="#fn:p6-2">14</a></sup></p>
+<p>bottom or from neck. From these any individual one [dwelling] of required definitions can be constructed as one likes most.</p>
+<p>52. That is Nagara which is two-cornered from bottom onwards to stupi.</p>
+<p>They understood that dwelling as Dravida which is eight-cornered [at]</p>
+<p>head and neck.</p>
+<p>53. That dwelling is called Vesara which is endowed with circular neck and head. This is said with reference to dwellings devoid of peak, niche, etc.</p>
+<p>Here again it is clear from both references to the Wesara style that its most important characteristic is that it is circular above the neck and, further, that neither of the other two styles can have this feature. In the second reference to these two styles their characteristic shapes are referred respectively to the same parts as in the Manasara and Suprabhedagama; but in the initial reference they are referred in both to the whole building “from bottom to sikhara ” just as they are in all three styles by Ram Raz. Thus the second definition of Dravida agrees with buildings in that style, but the other does not. Both the definitions of Nagara agree with those of the Manasara and Suprabhedagama in saying that the characteristic shape extends from the bottom to the top; but both give this shape as “two-cornered”. So far as we know “two-cornered’” can only relate to an apsidal building; but of this there is here no further indication, and Nagara is the only style in which such buildings are mot mentioned in the Manasara definitions. Obviously the Silparatna account is confused, and we suspect that like too many others it has been compiled from purely literary or even traditional sources, without consideration of actual buildings.</p>
+<p>In this impression we are confirmed by the author’s geographical location of the styles. He tries in verses 40-50 to link each of the three styles with a particular one of the three chief castes, of the Trimiurti, of the three temperaments, and of three regions of aeHRAIRS gt at AAT aaa afihe aims) ais aaa Be: u 52 0 auen(as)- fT Fat rata</p>
+<p>Rensadiaat salt Bar KagA_ wy 638 0 akritih kathyate ’dhuna |] 50 ||</p>
+<p>Miiladasikharam yugasra-rachitath gehath smritamn Nagaraih</p>
+<p>Mialadasikharakriyath shaduragasrodbheditatn Dravidam</p>
+<p>Teshvekam prithagattalakshma suvidadhyadatmanah sammatam || 51 ||</p>
+<p>JanmAdi.stiipi-paryantarh yugasrath Nagarath bhavet 7</p>
+<p>Vasvasram Sirshakath karnath (kanthath) Dravidath bhavanath viduk |] 52 ||</p>
+<p>Vritta-karna (kantha)-siropetath Vesarath harmyamfritam</p>
+<p>Kitakoshthadihinanath harmyanam kathitam tvidam |] 53 || India. It is therefore not altogether surprising to find that his two consecutive accounts are not wholly consistent with one another. He links Nagara with the sd@tvika temperament, Vishnu, Brahmins and the region from the Himalayas to the Vindhyas; Dravida with the rdjasa temperament, Brahma, Kshatriyas and (1) the Dravida country or (2) the region from the Vindhyas to the Krishna; and Vesara with the tamasa temperament, Siva, Vaisyas and (1) the region between the Vindhya and Agastya (Podiyil) Mountains or (2) the region from the Krishna to Cape Comorin. Clearly such a geographer cannot be implicitly relied upon.’ He seems, indeed, not to have been without his own doubts, for in verse 44, between the two versions, he says “ All styles can be found in all countries, so say some.” ?</p>
+<p>That the terms Nagara, Vesara and Dravida are more or less geographical in origin seems, however, to be generally believed. The geographical implication of Dravida is obvious, especially when taken in connection with the location of temples characterised by an octagonal sikhara over the vimana. But that of Nagara and of Vesara is less easy to determine and has been discussed at length by P.K. Acharya.2 He concludes that Nagara probably refers to the land of the Nagari alphabet, which is the northern part of India. This agrees with the location suggested, though not altogether reliably (as noted above), in the Silparatna and with the well known fact that the word Nagara, though used of many different places, was especially associated with the capital of the Mauryan empire, Pataliputra. But no real proof seems to be available. His identification of Vesara with Telugu is still more unsatisfactory, and is rendered extremely improbable by the fact that this country lies entirely outside the extensive area of which Vesara temples are characteristic. Whatever its origin, by the time of the compilation of Manasara it had evidently come to be applied definitely to what is now known as the northern style.</p>
+<p>It is thus clear that the northern and southern styles, the two main styles of temple architecture as we find it to-day, are the Vesara and Dravida styles respectively of the Silpa-Sastras (see pl. i, figs. 3&amp; 1). To what was the term Nagara applied?</p>
+<p>We have already pointed out that the association of Nagara with a northern style, though by no means proved, goes back at least to the latter part of the sixteenth century. But even if this association is admitted the term northern is itself relative and Ram Raz, on page 3 of his ‘‘ Essay,” gives Southern India as the place where the Silpa-Sastras are found, adding on page 9 “that all these treatises were composed in the South of India,<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">15</a></sup><sup id="fnref:p8-2"><a class="footnote-ref" href="#fn:p8-2">16</a></sup> there appears indeed no reason to doubt, for they seem to have been the standards by which the existing religious structures were reared throughout this part of the peninsula.” that the Manasara does so also we may cite the following indications which were at once revealed by an examination of those parts of the text that seemed most likely to throw light on the matter. Acharya’s translation does not, unfortunately, follow the text sufficiently closely for our purpose, the name Subrahmanya in the original being, for instance, usually translated by its northern equivalent, Kartikeya.’ Our references, therefore, are all to his volume of Sanskrit text.</p>
+<p>Siva’s principal emblem in the north is a trident, in the south an antelope and a small drum. He is described in connection with his temples in lines 119-121 of ch. xii (p. 67) and in connection with the iconography of the Trimurti in lines 74-75 of ch. li (p. 336), in both cases in his principal southern form, the trident not being mentioned.</p>
+<p>Siva’s second son is generally known as K@rtikeya in the north and as Subrahmanya in the south. In ch. ix, on the lay-out of a village, line 277 (p. 42) mentions the “ temple of Subrahmanya” and line 390 (p. 46) the “temple of Shanmukha”. In ch. xx on two- (line 12, p. 192), and in ch. xliii on temple cars (line 152, p. 291) the name Subrahmanya is again used. In one of these chapters, ch. xxxii (line 142, p. 197), the name Guha is used as well. In ch. 1 on ornaments (line 305, p. 333) the name Shaumdtura is used. Kartikeya, so far as we have seen, is never used. Of the names Skanmukha, Guha and Shdumiatura, the first is and the second used to be well known in South India. The third means “ having six mothers” and is thus the nearest approach we have found to Kartikeya, having the same meaning though a completely different form.</p>
+<p>Lastly we may mention as supplementary evidence, though as the work apparently purports to deal with India generally it is less definitely conclusive, that in line 12 of ch, xxxii there is a reference to the position to be assigned to the temple of Jyestha, an exclusively southern goddess’, and that lines 126-162 of ch. liv on the iconography of the Saktis (p. 359), are devoted to the Saptamatrikas, whose cult is also southern.</p>
+<p>Even, therefore, if Nagara was regarded as northern, as is perhaps probable, it need not necessarily have been located north of the Vindhyas, but might have been anywhere north of the Dravida country.<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">17</a></sup> The description, “quadrangular from the base to the top,” would apply to any ordinary quadrangular building with either flat or pitched roof; and Buddhist sculptures, as well as the well known monolithic copy at Mahabalipuram (see above, p. 2, footnote I), show that quadrangular buildings with pitched roofs of thatch were used as shrines at a very early date. So far as we know, however, the only style of architecture that can be traced back to such structures’ is confined to Bengal and not of great antiquity.</p>
+<p>The quadrangular temples with pitched roofs at Bhatkal on the Kanarese coast, illustrated on pls. cxliii-cli of Cousens’ “ Chalukyan Architecture of the Kanarese Districts ’’ °, seem to be examples in stone of a type of wooden temple still in common use in Malabar, their walls reminiscent of the railings of Buddhist stupas. Apart from their wooden prototypes, such temples do not seem to be either numerous or early, the few described by Cousens being from the time of the Vijayanagar Empire (Cousens, p. 134). This style, therefore, is not likely to be one mentioned in the Manasara.</p>
+<p>Nor is it likely, in view of the traditional northern associations of the term Nagara, that this style was located in the Tamil country; and very few temples fitting the definition occur there. One such at Mahabalipuram has just been mentioned. But there are two others, less well known, at the same place to which we would here call attention as we think they throw light on the small and otherwise very puzzling group of temples at Kodumbalur in Pudukkottai State. A little to the north of the Dak Bungalow and not far from the Buckingham canal stands the monolithic Vala‘yankuttai Ratha’ (pl. 1, fig. 5), with two other monolithic rathas close together at a few hundred yards distance from it. In the former and in one of the latter the sikhara is square, in the remaining one it is octagonal. All are much less completely finished than any of the Five Rathas, especially towards the base; and small rearing lions are present in all between some of the clustered corbels. Similar lions are found in the same situation in the so-called Arjuna Ratha and beneath the eaves of its lower (but not upper) tier of cells, as also of the single tier of cells in the so-called Bhima Ratha next to it, which are on the same level. From the rest of the Five Rathas they are absent. The two rathas in which they are present are the middle pair of a row of four and may thus well have been the last to be freed from the original mass of rock from which they were carved ; and the one in which they are found among the corbels is the most exquisite of them all. It is therefore likely that such lions were first introduced in the later temples of the reign of Narasimhavarman I. They reach their fullest development in the facade of the unfinished Pancha Pandava Mandapa, and are replaced in the later Pallava style (developed by Narasimhavarman II) by rearing lions of much larger size on the pilasters, The three rathas under consideration probably, therefore,<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">18</a></sup><sup id="fnref:p10-2"><a class="footnote-ref" href="#fn:p10-2">19</a></sup><sup id="fnref:p10-3"><a class="footnote-ref" href="#fn:p10-3">20</a></sup></p>
+<p>Though none of them bear the rearing lions on the pilasters that seem to be an invariable feature of later Pallava architecture’, the isolated Valaiyankuttai Ratha shows one feature which is not otherwise found in temples of the early period, though very common later. This is a short and extremely stout pilaster that is used in place of carved figures to fill the space between the somewhat widely separated miniature cells (pl. i, fig. 5; compare pl. i, fig. 1) From this we conclude that this ratha at least belongs to the end of the early Pallava period. Another feature which seems at first sight to be a later characteristic is the representation, on the south side, of a lintel supported by a pair of slender pilasters in low relief, from the centre of which hangs a tassel-like ornament—a form of decoration found in the Pallava temples of Conjeevaram. But as this side is clearly unfinished itis probable that a double-arched torana was intended above it as on the north side.</p>
+<p>At Kodumbalur in Pudukkottai State? only two of a group of three temples are standing and, though of much finer workmanship as well as in a more developed style, they bear a clear resemblance to the Valaiyankuttai Ratha. The square sikhara is somewhat broader and more elaborately carved. The upper of the two tiers of cells is replaced by four bulls, one at each corner, a form of ornamentation that seems to have been introduced in the time of Narasimhavarman IL The basement of both tiers of cells, and of the ground floor as well, is decorated with a line of conspicuous animal busts such as are generally associated with Chola temples. The lower row of cells is present and consists, as in the Valaiyankuttai Ratha, of one cell at each corner with one in the middle of each side between them, but the latter differ in being much enlarged, reaching the base of the upper tier, and in being set a little forwards from the line of the wall, as is also the middle (and only important) niche of the ground floor. In one of the two temples (pl. i, fig. 6) the simulated low wall connecting the row of cells is carried right across the middle one, thus taking on the appearance of an additional tier of eaves supporting the upper part of the middle cell, the lower part being represented only by pilasters. In this temple, but not in the other, on either side of this cell is a stout pilaster, round instead of rectangular, but otherwise corresponding to the pair of stout pilasters in this position that form one of the most conspicuous features of the Valaiyankuttai Ratha. The other pilasters are simple but have very broad square capitals. Their corbels (pl, ii, fig. 11) have wave ornament (tarazga of the Silpa-sastras) lightly indicated on either side of a plain median band, but instead of their ends being rounded like Pallava corbels they are sloped at an angle of about 45° like those of the Chola period. These pilasters and corbels are, moreover, practically identical with those of the temple at Bahur, beiween Cuddalore and Pondicherry, which Jouveau-Dubreuil has described as an example of<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">21</a></sup><sup id="fnref:p11-2"><a class="footnote-ref" href="#fn:p11-2">22</a></sup> Pallava-Chola transition. They are also remarkably like the pilasters and corbels of the Navalinga temple (Cousens, pl. Iviii) at Kukkanur in the Chalukyan country, the date of which is uncertain but cannot be very widely removed from the date of that transition (see below, p. 20).</p>
+<p>The sudden complete change in the Tamil country from the rounded corbels used by the Pallava kings to the corbels with sloping ends used by the Chola kings has never been explained, and the Bahur and Kodumbalur temples may perhaps represent an indigenous Chola tradition based on, but distinct from, that of the Pallavas immediately to the north. If, in the formation of this tradition, there has been any Chalukyan influence, these corbels, like the similar ones of the Navalinga temple at Kukkanur, can readily be derived from the form of Chalukyan corbel shown in fig. 8 of pl. ii. But as this would involve considerable simplification of design, direct development from simpler corbels of similar form is more probable.</p>
+<p>The date of the Kodumbalur temples is still a matter of controversy. As one of them bears an inscription referring to the conquest of Badami by the builder’s grandfather and the slaying of the Chalukyan king by his father, it is tempting to see in them not only the influence of Pallava architecture through the Valaiyankuttai Ratha but also that of Chalukyan temples such as those just mentioned, which also have square sikharas. This would be quite possible if the reign of Vikramakesari, the builder of the Kodumbalur temples, was from about 950-970 A.D. as suggested by Nilakanta Sastri,' though a century earlier would seem to fit better. And the much earlier date suggested by Heras*is just possible if these temples are a development of the Valaiyankuttai Ratha, itself evidently a development of the rathas known to have been made by the very king with whom, according to this theory, Vikramakesari’s father should be contemporary, though perhaps somewhat younger.</p>
+<p>But the Nagara style cannot well be identified with any such small group of temples, and we must probably in any case look for it further north.</p>
+<p>Quadrangular, flat roofed temples were also built in very ancient times, and some from the Gupta period still exist in northern India? It was presumably from such temples that the Kadamba style of temple architecture arose (pl. i, fig. 2), a style which also fits the definition of Nagara, though later it combined with the neighbouring Chalukyan to produce the Hoysala style. In Moraes’ “Kadamba Kula” the eighth chapter of part vii “Internal History” is devoted to architecture. Definite evidence of date seems un-<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">23</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">24</a></sup><sup id="fnref:p12-3"><a class="footnote-ref" href="#fn:p12-3">25</a></sup> at Halsi (fig. 26"), built of enormous masses of stone is, he thinks, ‘‘ probably the one said to have been built by the Kadamba King Mrigesavarmma, who lived in the fifth century of our era.” The first stage in the evolution of a tower is seen in a group of temples at Kadaroli (fig. 27), built in the bedof the Malaprabha. ‘They are small square buildings, each surmounted by a tower with the kalasha ontop. This toweris a perfect pyramid marked with horizontal stages that have the appearance of steps. These steps are quite plain.” Inthe Hattikesvara temple at Halsi, ‘On either side of the doorway there appear for the first time those perforated screens or pierced stone windows that later on became a permanent feature of all Kadamba temples.” In the towers of the Hindu temple and Jain basti at Yalavatti (figs. 30 and 31) the horizontal stages “are for the first time divided into rectangular parallelopipeds; but as yet they are uncovered by ornamental details, * » « »« »* Another new feature is that the walls of this temple have a horizontal band running in the middle, on which are carved a few geometrical designs. These structures probably belong to the later Kadamba period, for they differ very little from the monuments built in the time of Jayakesi II, the Goa Kadamba king. The Ramesvara temple at Halsi (fig. 28) shows another motif that was developed at this period. The tower « *« »* has now a projection added to it, having in front an arch with a simulated cell” on which the horizontal stages are continued. In the Varaha-Narasimha temple at Halsi (figs. 32 and 33) this projection has a window on each side in addition to the one in front, and pierced stone windows are inserted above the overhanging eaves. “The perfection of the Kadamba style was evidently reached in the Sri Kamala-Narayana temple at Digamve” (figs. 34 and 35), built in the middle of the twelfth century. ‘“‘Itis a typical example of a temple built in the Kadamba style which had come under the Hoysala influence.” But the transition from Kadamba to Hoysala style is best seen in the Lakshmidevi temple at Dodda Gaddavalli (fig. 39), founded in the reign of the Hoysala king, Vishnuvardhana.? “The most striking thing one notices about this temple is that unlike the Hoysala towers its vimanas are not marked with ornamental details. Further they are shaped like perfect pyramids as those in the Kadamba temples, and are marked with horizontal stages, the bold outlines of which greatly attract the eye. Finally it is not built on a raised platform as the Hoysala temples. Among the details in this temple that are also common to the Hoysala shrines are the elaborately carved doorways, flanked by Vaishnava door-keepers, the ceiling with the lotus panel and the multiplication of shrines.”</p>
+<p>We have omitted all reference to Moraes’ account of the evolution of style in the pillars of Kadamba temples, not because we consider this of less importance, but because without a much more intimate knowledge than we possess of the temples in question we<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">26</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">27</a></sup> immediately concerned. But with regard to the vimana his figures show a feature which is of some importance to our subject, though he does not refer to it in the text. This is the square sikhara which, though rudimentary or absent not only in the apparently primitive Kadaroli temples but also in the presumably much later Varaha-Narasimha temple at Halsi, crowns the tower and bears the kalasa finial in the Ramesvara temple at Halsi and in the Hindu and Jain temples at Yalavatti, though in the latter the kalasa is missing. It is also present in the Kadamba-Hoysala transitional Lakshmidevi temple at Dodda Gaddavalli, and was evidently a frequent feature of Kadamba towers.</p>
+<p>Stepped pyramidal towers of similarly small height, often with their horizontal stages decorated in Kadamba fashion with a series of vertical projections, but with sikhara when present of more circular shape, are not uncommon over the vestibules of shrines of Vesara temples, as for instance at Bhuvanesvara in Orissa. But as vimanas they seem to be confined to the Kadamba style of temple, and in these their sikharas when present seem always to be more or less completely square. And such vimanas therefore fit the definition of the Nagara style “quadrangular from the base to the top”,</p>
+<p>A very different type of temple found in the neighbouring kingdom of the Chalukyas also, however, fits this definition and its history must, therefore, now be considered with Cousens’ “Chalukyan Architecture of the Kanarese Districts”? as our source of information. One of the most remarkable features of the architecture of this kingdom is the existence in it of temples in the northern or Vesara style, side by side with cthers resembling in their tiers of miniature cells those of the southern or Dravida style, with which they have consequently been classed. The earliest Chalukyan temple of which the approximate date has been ascertained is that of Mahakutesvara, about three miles east of Badami, which seems certain to have been built before 601 A.D. It may even have been built as early as the reign of Pulakesin I which is believed to have ended about 566 A.D. Its courses of miniature cells surmounted by an octagonal cupola- shaped sikhara (pl. ii, fig. I) naturally suggest Pallava affinities, and a rock inscription at Badami which speaks of “the Pallava, foremost of kings” is generally taken to show that the country must have been under Pallava rule for a time at that early date—though it seems to us that it might equally well refer to the known conquest by Narasimhavarman I in 642 or thereabouts *. As, however, the earliest existing Pallava temples of similar form were made by Narasimhavarman I, who ruled from 630-668 A.D. we are forced to the conclusion that, though the Pallavas may have derived their style from the Chalukyas, it is most unlikely that the Chalukyas derived their style from the Pallavas as is generally held. The latter is, indeed, completely impossible unless it be from Pallava<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">28</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">29</a></sup> temples earlier than any that now remain’. And as, after the death of Pulakesin II in A.D. 642, the Chalukyan “country was invaded and occupied for some thirteen years by the Pallavas”, during the reign of Narasimhavarman I, the very king who made the earliest existing Pallava temples of this form, the possibility that the Pallava style was derived from some of the early temples of the Chalukyan kingdom receives strong circumstantial support. But has borrowing in either direction necessarily to be assumed? The only satisfactory explanation of the form of such temples yet put forward is that they are modelled on pyramidal Buddhist wiharas; and Buddhist remains are more numerous outside the Pallava country than within it. Narasimhavarman’s use of miniature cells for decoration is not confined to his pyramidal temples, but is shared by those with barrel roof, rectangular and apsidal, as well as by temples in the Chalukyan country ; and all his miniature cells are of one storey whereas the corner ones of the uppermost terrace are two-storied in both the early Chalukyan temples in which they survive, the other four being flat with a window-ornament on the corresponding face of the sikhara above. Moreover Fuhrer’ describes the remains at Rampur in the Bareli District of the United Provinces, of “a large two-storied Saiva temple, built of carved brick and dating from the first century B.C.2 « * « standing ona raised platform measuring 109’ 0" x 107’ 2” x 12’ 6”. The first terrace measures 78’ 454" 72’ 11"x 11’ 6’ and is surrounded by nine cells on each side; whilst the second terrace measures 55/ 7” x 53’ 7144” x11’ 0" and is surrounded by seven cells on each side but the west, where a long flight of steps leads up to the entrance of the sanctum, the exterior dimensions of which are 48’ 6’x 45’ 10”. From these dimensions it is evident that the temple must have been about 70 feet in height above its own floor, or 105 feet above the country. The foundations of the temple are built of very large bricks, 18” x 12” 3’, and the exterior walls are enriched by a display of ornamented bricks and terra-cottas illustrating scenes from the life of Siva. The variety of patterns is infinite, and many of them are bold and effective.”</p>
+<p>From this it appears that temples of stories diminishing in size from below upwards, each surrounded by cells, were not unknown at a very early date and very far north. If this correctly indicates the age and distribution of such temples, both are much greater than has generally been supposed, and more or less similar temples in stone might well appear in different places independently of one another.<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">30</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">31</a></sup> The only Chalukyan temple with octagonal sikhara described by Cousens, other than the Mahakutesvara, is that of Malegitti-Sivalaya at Badami, the date of which is not indicated by any inscription. Cousens says (pp. 52-53) “It is of the same style as the Meguti and the other older temples at Aihole, and of the same class of work as those at Mamallapuram, only that its outline and general design have a much older appearance than in the latter.” It closely resembles the Mahakutesvara temple in its whole style, as does also the more ruinous Meguti temple at Aihole, built in 634 A.D., the sikhara of which, together with the greater part of its upper courses, is unfortunately missing.</p>
+<p>Of the other ancient temples at Aihole, Cousens regards that of Lad Khan as even older than the Meguti temple. But in spite of its massive structure and of the simple form of the corbels on its exterior, its inside pillars bear corbels similar, indeed, to those found apparently in most of these temples, but of an ornate form that demands a longer explanatory history than any in the Mahakutesvara, Malegitti-Sivalaya or Meguti temples; and its elaborate pierced stone windows are in marked contrast to the simpler ones of those temples. Evenif it is older it cannot therefore be considered as architecturally a forerunner of the Meguti temple.</p>
+<p>The form of corbel to which we refer need not necessarily have been evolved in the Chalukyan country, for it may have come, like the Vesara vimana, from outside. But the method of its evolution is clear and can be actually traced in the temples with tiers of cells that we are specially considering. And we wonder whether it is not more than a coincidence that of the two Chalukyan temples in which the lintel of the doorway is prolonged beyond the jambs, both of which are in Vesara style, the Kadsiddhesvara at Pattadakal (Cousens, pl. lii)is small and apparently simple throughout—unfortunately its detail is not very clear in Cousens’ figures—-while temple No. 9 at Aihole (Cousens, pl. xvi)’, though otherwise richly carved, has all its pillars and corbels of a very simple type. Cunningham? mentions such doorways among the characteristics of temples of the Gupta period, and points out that “ This peculiarity was no doubt derived from the original door-frame of wood, in which the prolongation of the lintel is a matter of necessity”’ The severely plain Huchchimalli-Gudi at Aihole is perhaps still older. For on p- 20 of his “ Architectural Antiquities of Western India” (India Society, London, 1926) Cousens says of it “the interior of the temple is perfectly plain, excepting the shrine doorway, which follows the style of some of the cave doorways.”</p>
+<p>The Mahakutesvara and Malegitti-Sivalaya temples, and presumably the more ruinous Meguti temple also, are characterised by their octagonal sikhara, their comparatively plain and simple pillars and pilasters and their simple corbels. The sikhara has window ornaments on four of its eight sides and is surrounded by eight miniature cells—those under the window ornaments flat topped, those at the corners two storiedwhich partly hide its base and the short and not very strongly marked neck below it.<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">32</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">33</a></sup> The pillars are square and massive. The simplest corbels seem to be those over the pillars of the porches of the Mahakutesvara and Meguti temples (pl. ii, fig. 5), which are rectangular in profile but apparently with the corner slightly rounded, those of the porch of the Malegitti-Sivalaya being more evenly rounded with a slightly raised band along the middle (pl. ii, fig. 6), and those in the interior of this temple similarly rounded but with light wave ornament (taranga of the Silpa-sastras)—whether with or without a raised median band Cousens’ diagramatic section, which is all we have to go upon, does not show (compare pl. ii, fig. 7). As to the form of those in the interior of the Mahakutesvara temple we unfortunately have no information. The corbels over the pilasters of the Mahakutesvara temple, like those over its porch pillars, seem to be approximately rectangular; but the details visible inthe figures of this important early temple are tantalisingly meagre. Those over the pilasters of the Meguti temple and over most of those of the Malegitti-Sivalaya are evenly rounded with light transverse wave ornament on either side of a plain and slightly raised median band (compare pl. ii, fig. 7). But those over the pilaster on the north-east corner of the latter temple, and over the next one on each side of this, are rectangular—much as they appear to be in the Mahakutesvara temple, but with two clefts below crossing one another at right angles. . This is a form of corbel with which we are not otherwise acquainted. Another feature of the Malegitti-Sivalaya temple, of particular interest, is the double-arched torana springing from the mouths of a pair of makaras that is found over some of its niches and plain windows of pierced stone. If the Pallava king Narasimhavarman I borrowed the storied form and miniature cells of his principal temples from the Chalukyas, he certainly did not need to look to them for his rounded corbels, often with light transverse wave ornament (sometimes on either side of a plain and slightly raised median band), nor for the double-arched torana springing from the mouths of a pair of makaras which he used in decorating his Durga temple 3 for both were used in his own country by his father Mahendravarman I, the former in Trichinopoly and Siyamangalam, and the latter in Siyamangalam and Dalavanur.* The former can so naturally be derived from simple wooden originals that they might easily have appeared independently in different places. But the latter cannot be so readily explained, for it is an elaborate and conventionalized form of ornament presenting a remarkable similarity of detail in the two kingdoms. The Malegitti-Sivalaya seems to be the latest of the three Chalukyan temples we have been discussing; so if borrowing occurred—and here we see no possible alternative—it can in this case only have been from Pallava by Chalukya and it may well have resulted from the recorded invasion of the Pallava kingdom by the Chalukyas in Mahendravarman’s reign.?<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">34</a></sup></p>
+<p>The free standing temples of Narasimhavarman I (pl. i, fig. 4), all of which are monolithic, though very similar to the three early Chalukyan temples that we have been considering, lack their closed vestibule with its pierced stone windows but are otherwise clearly more advanced in style. The octagonal sikhara of the pyramidal ones has a window ornament on each of its eight sides and is raised on a longer and narrower neck well above the surrounding cells which, like those of the lower tiers, are allof one storey only; and this raising greatly enhances its effect. The upper stories are relatively higher and have images carved in their niches as on the ground floor. And fluted circular pillars with lion bases are introduced. The subsequent development of this southern style forms the subject of Volume I of Jouveau-Dubreuil’s “ Archeologie du Sud de 1’ Inde” published in 1914 and need not be further elaborated here, for there can be no possible doubt that it is to this style that the term Dravida of the Silpa-sastras was applied.</p>
+<p>But the subsequent development of style in temples of superficially similar form in the Chalukyan country was on different lines, and from this time onwards they are characterised by having the sikhara square instead of octagonal. They therefore fit the definition of the Nagara style and thus claim our further attention. That they cannot rightly be classed as Dravidian has been briefly pointed out by Jouveau-Dubreuil, on account of the form of their pillars, on page 179 of his work just mentioned.</p>
+<p>The next Chalukyan temple of this series that is dated by an inscription is the Sangamesvara at Pattadakal (pl. ii, fig. 2) built by Vijayaditya-Satyasraya who reigned from 696-733 A.D. With this, on account of their almost identical style, must be classed the ruined temple on the northern fort at Badami and the shrine—the earliest part according to Cousens—of the main temple of the Bhutanatha group at the same place. These temples all have a simple square pyramidal tower surmounted by a broad square sikhara with a window ornament on each side. The sikhara is raised ona short but very distinct neck above the surrounding cells, which are reduced to one on each side in the Sangamesvura temple, even this one being much reduced in size in the temple on the northern fort at Badami and so far as we can see being absent in the Bhutanatha tower. The towers of the two Badami temples are relatively tall and slender and that of the Bhutanatha at least has had a shrine inits lowest storey, z.¢., on top of the ground floor. Shrines thus elevated usually indicate that a temple has been Jain. The lower tiers of cells are also much reduced in size in the former of these two temples, much less so in the latter and in the Sangamesvara. The ground floor of the former of the two Badami temples is severely plain and that of the Bhutanatha is not visible in Cousens’ figure. That of the Sangamesvara has figures carved in the niches and the double arched torana is present, probably in a somewhat modified form—unfortunately the figure is not clear as to its details. Of the inner hall of the oldest part of the Bhutanatha temple Cousens says (page 55) “The pillars are of the same massive style as those in the temple of Malegitti-Sivalaya,” but his figure (pl. xxxiii) shows them to be definitely more advanced in ornament, while the wave ornament on either side of the very prominent middle portion of their corbels is deep and conventionalised as in the corbels of the temple of Lad Khan, etc., referred to on p. 14 above. These three relatively simple temples with square sikhara are evidently derived from temples like the Mahakutesvara and Malegitti-Sivalaya, the octagonal sikharas of which bear window ornaments only on alternate sides, and they thus connect the latter with the numerous Chalukyan temples of later date in similar but more elaborate style, in practically all of which the sikhara is essentially a square though in most its outline is somewhat modified.</p>
+<p>A square sikhara, as pointed out above (p. 12) occurs also ina number of Kadamba temples, But if one has been inspired by the other it is probably the Kadamba by the Chalukyan; for the Chalukyan examples have simple and definite window ornaments, whereas in the figures we have seen of Kadamba examples these ornaments appear more conventionalised and less window-like. Even in temples with octagonal crowning sikhara, whether Chalukyan or Pallava, the miniature cells at the corners have square sikharas so that the making of the crowning sikhara of the temple in the same form might easily occur; and as already pointed out above (p. 8) this has happened in two monolithic rathas at Mahabalipuram, both probably of later date than those made by Mahendravarman I.</p>
+<p>In their later temples at Conjeeveram the Pallavas seem also to have departed at times from their octagonal sikhara in favour of round or square. But such sikharas are never broad as in the temples just described. They retain instead the proportions of the more typical octagonal ones which seem, moreover, invariably to have been used in the larger vimanas not only. by the Pallavas but also by their successors the Cholas, and thus always to have been those most characteristic of the southern style.</p>
+<p>In the Chalukyan country on the other hand, the square sikhara, once introduced, was permanently adopted though it underwent considerable development as time went on.</p>
+<p>The next temples in this series are those of Virupaksha and Mallikarjuna at Pattadakal, built by the queens of Vikramaditya II who seems to have reigned from about 733-746 A.D. In these a decorative projecting gable is added to the front of the tower, a round instead of a square sikhara resembling, however, a depressed cupola—not an amalaka. The richly decorated pillars, pilasters, corbels, pierced windows, and decorative detail generally, also resemble those of the above described Chalukyan temples, of which they form a natural continuation, much more closely than they do the temples of the Tamil country from which, on account of their tiers of miniature cells and certain inscriptions mentioning a craftsman from the south, they have been regarded as having been copied. These inscriptions are on the Virupaksha temple, and there is also one on the neighbouring Papanatha temple that contains a similar reference,</p>
+<p>In spite of the miniature cells bordering the roof of the Papanatha temple, that it belongs to the Vesara series is proved not only by the form of its tower but also by the motif with which its walls are decorated. This differs from all motifs that we know of on temples of the series we have been discussing, though it may not improbably have suggested the somewhat similar one used on the Kallesvara temple at Kukkanur and most other temples of later date; but something very similar is seen on the small Vesara temple in the foreground of the lower photograph of the Mahakutesvara temple on Cousens’ pl. xxvi’. The Papanatha temple is believed to be slightly earlier than the Virupaksha, but the presence of a projecting gable in front of its tower, similar to (though much shorter than) that of the Virupaksha, indicates that it is unlikely to be much earlier,</p>
+<p>The inscription on the Papanatha temple may be literally translated thus :—</p>
+<p>Hail! Chattara-Révadi-Ovajja of the Sarvasiddhi- Acharyas, constructor inthe south, acquainted with the secrets of the Sri Si/émuddas*.</p>
+<p>According to Fleet*® sile is the Kanarese form of the Sanskrit word sla meaning stone, and Mudda is a Jamgam or Lingayat name. From this it appears that Chattara- Revadi-Ovajja of the Sarvasiddhi-Acharyas had been a builder in the south, presumably (though not necessarily) in the Tamil country, and was also versed in the secrets of certain well known Kanarese stone-masons. Presumably he was the architect of this temple but even if, as is generally assumed, he was himself a Tamil, he contributed to it nothing from the Dravidian style that was not already in regular use in the Chalukyan country, its only new feature being its combination of elements from both the local styles which previously seem to have influenced one another remarkably little. The two inscriptions on the Virupaksha temple relating to a craftsman from the south may be literally translated as follows :—</p>
+<p>1. No excommunication from caste of the wisdom-possessing people of the land who have attained divine favour, having given the fillet called</p>
+<p>Mime-Perjjerepu and the name Acharya of the three worlds to Sri Gunda of unimpeded course of action, the sitradhari who made the temple of the queen of Vikramaditya, the favourite of the world; immunity to those united to the guilty one * ® * 4<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">35</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">36</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">37</a></sup><sup id="fnref:p20-4"><a class="footnote-ref" href="#fn:p20-4">38</a></sup><sup id="fnref:p20-5"><a class="footnote-ref" href="#fn:p20-5">39</a></sup><sup id="fnref:p20-6"><a class="footnote-ref" href="#fn:p20-6">40</a></sup></p>
+<p>2. Hail! Let it be known that these are the names of the Acharya who averted the excommunication of the wisdom-possessing people of this district after they had given Mime-Perjjerepu to the sitradhari who made this temple of Lokesvara of Sri Lokamahddévi of Vikramaditya, the worshipful one who thrice conquered Kanchi—Hail ! Sri Sarvasiddhi- Acharya, abode of all virtues; creator of many cities and houses; perfect and refined in conversation; houses, palaces, vehicles, seats, couches, his jewelled crown and crest jewel; the siitvadhari of the southern country’. It is evident from the second of these inscriptions that the subject of them, whose name the first shows to have been Sri Gunda, definitely belonged to the south; but again we can find nothing distinctively Tamilian in the structure of the temple. Monier Williams in his Sanskrit-English dictionary gives carpenter, artisan, etc., as the meanings of sutradhari, and Fleet regards a siitradhari as an assistant to the sthapati or master-craftsman, in which capacity he would presumably take little or no part in the designing. But it seems almost impossible that such glowing terms as are used in these inscriptions could be used of anyone thus subordinate. Current tradition associates the word with wearers of the siitra or sacred thread of craftsmen’s castes; and the Vdchaspatya and Sabdakalpa-druma both apply it to one born of a Sudra woman by Visvakarma, the mythological founder of the science of architecture. We therefore interpret “ sitradhdri of the southern country’? as meaning “architect of the southern country ” and it is difficult to see from what southern country an architect could have come unless it was the Tamil country. That Tamil craftsmen were employed under Chalukyan kings receives confirmation from the name Mahéndrapallavachdri of the engraver of an inscription in the Gooty Taluk of the Anantapur District (No. 343 of 1920) from the reign of Satyasraya Sri Prithvivallabha, a well-known name for both Vikramaditya Il and his father Vijayaditya. The vimana of the Virupaksha temple perhaps resembles those of Pallava style in being more gracefully slender than its Chalukyan predecessors. But if Sri Gunda was a Tamil architect taken to Pattadakal by Vikramaditya, on account of the latter’s recorded admiration of the Conjeeveram temples, it is remarkable that the temple he built is so completely Chalukyan. Nothing is recorded as to the cause of the excommunication mentioned. If, however, Sri Gunda was a royal favourite brought in from a distance, it<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">41</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">42</a></sup><sup id="fnref:p21-3"><a class="footnote-ref" href="#fn:p21-3">43</a></sup><sup id="fnref:p21-4"><a class="footnote-ref" href="#fn:p21-4">44</a></sup><sup id="fnref:p21-5"><a class="footnote-ref" href="#fn:p21-5">45</a></sup><sup id="fnref:p21-6"><a class="footnote-ref" href="#fn:p21-6">46</a></sup> seems not unlikely that the local “ wisdom-possessing people,” presumably skilled craftsmen, may have “united with the guilty one” against him, offering him, however, abject apology when they saw that his “course of action” remained “ unimpeded” while they suffered excommunication. How “the guilty one” was dealt with we are not told.</p>
+<p>The Navalinga and Kallesvara temples at Kukkanur show the next stage of development, the setting forward of the middle portion of each face of the vimana, probably in imitation of a similar feature found in all Chalukyan vimanas in Vesara style illustrated by Cousens, even the earliest of them. In the Navalinga vimanas, which are richly decorated and fully retain the characteristic tiers of miniature cells, this setting forward of the middle of each face seems to be confined to the sikharas, though of this we do not feel absolutely certain and the sikhara is perhaps the part of the tower where one would least expect it. But in the vimana of the Kallesvara temple, which though less richly decorated appears to be somewhat later, having the stories less strongly marked, it extends from top to bottom. The corbels above the pilasters on the walls of these temples, instead of being rounded as in earlier temples of the series, have their ends sloped at an angle of 45°. They have light wave ornament on either side of the usual median band, and both they and the pilasters below them closely resemble those of the temples at Kodumbalur and Bahur in the Tamil country mentioned above (pp. 9-10). The pillars.(Cousens, pl. lvi) are, however, clearly Chalukyan. From the position of these temples in the evolutionary series their date cannot differ very widely from the approximate date, 850 A.D., of the similar change which occurred in Dravida temples when the Pallavas were superseded by the Cholas, concerning the possible significance of which see above, p. I0.</p>
+<p>As time went on the temples of the Chalukyan series we are describing seem to have absorbed more and more completely the originally distinct Vesara series of the same kingdom, and apparently also the series characteristic of the adjoining Kadamba kingdom briefly described above (pp. 10-12), thus giving rise to the remarkable style of the Hoysala kings.</p>
+<p>From what has been said it is evident that in the adjoining kingdoms of the Kadambas and Chalukyas there existed three different styles of temple architecture: the Vesara style widely distributed in northern India and early adopted by the Chalukyas but never, so far as we know, by the Kadambas; and two other styles, one in the Kadamba kingdom and the other in the Chalukyan, both of which fit the Silpa-Sastra definition of the Nagara style “quadrangular from the base to the top.” As already indicated (pp. 8-10) we know of no other such style to which the Silpa-Sastras are likely to have referred. Unfortunately we know of no definite indication as to which of these styles was so designated, or whether it was regarded as a term sufficiently general to include both. But it seems clear that anyone of sufficiently wide knowledge to write a treatise like the Manasara, if personally acquainted with the style of either kingdom could not fail to know something of that of the other also, though if he wrote only from hearsay—and the reference to the three main styles is very brief and entirely lacking in information as to differences in detail—he might easily lack knowledge of the differences between the two.</p>
+<p>It seems to us, however, extremely likely that the Manasara was written in the Chalukyan kingdom, and that if Vikramaditya II brought Tamil architects there it was probably written by one of them, perhaps even by Sri Gunda of the Virupaksha temple inscriptions.</p>
+<p>Acharya gives 500-700 A.D. as the probable age of the Manasara, on the assumption that at some period between these dates the various types of building described had come into existence before the end of the period of unification of the greater part of India under the Gupta dynasty, when the very great difficulty of travel between different parts possessing different styles of architecture would presumably be at a minimum. But an architect coming from the south with a knowledge of Pallava buildings, at the time of Vikramaditya II, would find in the neighbourhood of the Chalukyan capital at least three temples—the Mahakutesvara, Meguti and Malegitti- Sivalaya--the with Pallava temples as of Dravida style ; ; ‘others with square sikhara and i in some cases at least pillars and corbels unlike anything Pallava, which fit the Manasara definition of the Nagara style; and many with their vimanas crowned with the circular amalaka in Vesara style. And to whom would the idea of preparing such a treatise as the Manasara be so likely to occur as to a foreigner to whom two of these styles were new and strange? The actual number of Chalukyan temples with square sikhara that now survive from the time of Vikramaditya II or before is, it is true, very small. But we take for granted that the temples of every early period that have perished outnumber those that have survived, often very considerably.</p>
+<p>In this connection it is also perhaps significant that the Manasara includes in the Vesara style a form of temple that can only be interpreted as apsidal, for the only apsidal temple in this style that we know of is the ‘‘ Durga” at Aihole.</p>
+<p>The Manasara is, moreover, much more concerned with the correct planning of villages, installation of images, selection of materials, etc., than with the three styles of architecture, which are only mentioned in one short passage. If Sri Gunda was the author it is not unlikely that it was mainly to superintend such matters that he was employed by Vikramaditya, in which case it is less surprising that the temple he built is in local style. The following of this style may even have been a matter of political importance in view of the hostility of local craftsmen (see above, pp. 19-20).</p>
+<p>That no information is given in the Manasara regarding differences in pillars, etc., in the three styles is remarkable, for the inclusion under two of them of buildings of two very different forms, pyramidal and apsidal, proves that form alone was not regarded as their criterion, as might otherwise have been supposed. But these differences, though they were already definite between the Dravida style on the one hand and the two Chalukyan styles (Nagara and Vesara) on the other, would be less obvious at the time of Vikramaditya than they are now with later developments to reinforce them, especially if no return visit by the author to the Pallava country was made, If this is the reason why there is no mention of such differences, the style prevalent in the country where the treatise was prepared would obviously form the basis of its descriptions; and a careful study of the Dravidian and Chalukyan pillars of the time, comparing the results with the text of the Manasara, may quite possibly remove all doubt as to the Manasara’s country of origin. But the forms of pillars are so varied that any such study will have to be much more detailed and critical than any that has yet appeared. The Kadamba temples seem to have been much less ambitious than the Chalukyan and to have followed the Chalukyan fashion in the introduction of the square sikhara (see above, p. 17), and presumably also of the projecting gable in front of the tower and the setting forward of the middle portion of each face; and an architect at the Chalukyan court may easily have regarded them as insufficiently important for separate designation in his treatise. In any case it seems clear that the term Nagara should be applied to the series of Chalukyan temples with Dravidian affinities which, as already pointed out by Jouveau-Dubrueil! are definitely not Dravidian. And among these we think should now be included the three early ones which alone could legitimately be classed as Dravidian, since it is evident that historically they form the commencement of this Chalukyan series, and it is quite uncertain whether they have any direct connection with the Pallava series.</p>
+<p>The term Dravida should thus be confined to the style that developed and is still followed in the Tamil country, the earliest surviving remains of which are Pallava; the term Vesara belongs to the northern style, hitherto unfortunately called Nagara by recent writers, in which the vimana is crowned by a circular amalaka; and the term Nagara applies to the series of Chalukyan temples which, owing to a strong superficial resemblance, have been wrongly included by most recent authors among the Dravida.</p>
+<p>SUMMARY OF RESULTS.</p>
+<p>1. According to the Silpa-sastras, including the Manasara and Suprabhedagama, the three main styles of temple architecture at the time when they were formulated were—</p>
+<p>A. Nagara, in which the vimana was quadrangular throughout.</p>
+<p>B. Vésara, in which the vimana was crowned by a circular sikhara above the neck.</p>
+<p>C. Dravida, in which the vimana was crowned by an octagonal or hexagonal’ sikhara above the neck. The Manasara adds an apsidal form in the case of both the Vesara and the Dravida<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">47</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">48</a></sup></p>
+<p>2. The Dravida style is that of the Dravida country, the earliest existing remains of which are Pallava. Several apsidal temples in this style are known (p. 2).</p>
+<p>3. The Vesara style is that in which the sikhara over the vimana has the round form of an amalaka, to which unfortunately the term Nagara has been applied by recent authors. There is an apsidal temple in this style at Aihole in the old Chalukyan kingdom. The origin of the term Vesara is obscure. There are no grounds for connecting it with the Telugu country (pp. 2, 6 and 21). regarded by most recent authors as identical with the Dravida style to which superficially it bears a close resemblance.(p. 22). The definition of Nagara may have been intended to apply to the Kadamba style also (pp. 10-11, 20 and 22). The origin of the term is obscure, but seems likely to have had associations with something northern (p. 6). The location of this style in the Chalukyan country is northern in relation to that of the Dravida style, whence there is reason to suppose that the author of the Manasara probably came (p. 7). 5. The chronology of Nagara temples in the Chalukyan country and of Dravida temples in the Pallava country is shown in the following table, in which relevant political events and the names of relevant kings are included in italics. The names of temples, the dating of which is based on structural evidence only, are enclosed in brackets. Date A.D. Chalukyan, Pallava. Date A.D, 550-600 Mahakutesvara.; 609-642 Pulakesin II, Besieged Mahendravarman I Mahendravarman I, Cavetemples and an 600-630 in Conjeevaram. Finally defeated amd inscribed stone pillar from a structural slain by Narasimhavarman J. temple of this reign are known.</p>
+<p>634 Meguti, Aihole. Narasimhavarman I, Cave and small 630-668</p>
+<p>? Malegitti-Sivalaya, Badami, monolithic temples at Mahabalipuram. 655-680 Vikramaditya I re-established Chalukyan rule in the kingdom of that dynasty and conquered Conjeevaram, 696-733 Vijayaditya, Sangamesvara, Pattadakal. Narasimhavarman IZ, Shore temple, 690-715</p>
+<p>Bhutanatha and ruined temple at Mahabalipuram ; Kailasanatha, Conjee-</p>
+<p>Badami. varam. 933-746 Vikramaditya IJ. Captured Conjeevaram but gave gifts to the Kailasanatha temple there. (? Papanatha, Pattadakal) ; Virupaksha &amp; Mallikarjuna, Pattadakal,</p>
+<p>754 Chalukyan kingdom conquered by the</p>
+<p>Rashtrakutas who held it for about 200 years.</p>
+<p>? Navalinga, Kukkanur. Pallava style superseded by Chola style, ca 850</p>
+<p>? =©Kallesvara, Kukkanur. 6. It is thus chronologically impossible that the earliest of these temples in the Chalukyan series could have been inspired by those in the Pallava series (pp. 12-13).</p>
+<p>7. An inscribed stone pillar proves the existence of structural temples in the reign of the Pallava king Mahendravarman I, though the earliest free-standing Pallava temples that now survive are from the reign of his son Narasimhavarman JI, all of which are moreover, monolithic. As the latter king used tiers of miniature cells in the ornamentation of all but the smallest of his free-standing temples, whether square, rectangular or apsidal in plan, it is probable that this was the ordinary style of decoration even before his time. It is believed to have originated in imitation of monasteries of several stories, of which the best authenticated example is the so-called Brazen Palace at Anuradhapura in Ceylon ; and there are no indications that such monasteries were particularly associated with the Pallava country. The remains of a large brick pyramidal Siva temple of about the first century B.C. with two tiers of cells, in the Bareli District of the United Provinces, even suggests that such temples may at that early date have been prevalent in North India also. It is therefore inno way improbable that the Chalukyan and Pallava series of temples decorated with successive tiers of miniature cells may have originated independently of one another. On the other hand it must not be forgotten that Narasimhavarman I probably saw some of the earliest of these Chalukyan temples when he captured Badami, where one of them is situated, and his monolithic temples may have been made after this (p. 13).</p>
+<p>8. The three earliest surviving Chalukyan temples with tiers of miniature cells appear to be the Mahakutesvara (before 600 A.D.), the Meguti, of which unfortunately the sikhara and most of the upper part is missing (634 A.D.) and the Malegitti-Sivalaya, (undated). In the two that are complete the sikhara is octagonal as in Narasimhavarman I's pyramidal temples, but it does not stand clear of the cells surrounding it, of which moreover the corner ones are two-storied andthe other four flat-topped but surmounted by the four window ornaments of the sikhara, All three have a closed vestibule with simple pierced windows in front of the shrine. This is absent from Narasimhavarman I’s temples, which have the sikhara raised well above the single storied surrounding cells, with a window ornament on each of its eight sides (pp. 12 and 14-16).</p>
+<p>g. The curious double-arched torana found in early Pallava temples appears in precisely the same conventionalised form in the Malegitti-Sivalaya temple, but so far as can be seen from Cousens’ figures not in either of the others. It was probably copied by the Chalukyas from the Pallavas after their attack on Conjeevaram under Pulakesin II (p. 15).</p>
+<p>Io. The earliest and simplest Chalukyan temple with square sikhara that can be dated is the Sangamesvara at Pattadakal built by Vijayaditya ( 696-733 A.D.), but with this must be classed the shrine of the Bhutanatha temple at Badami and a ruined temple at the same place (pp. 16-17).</p>
+<p>TI. Next in this series come the Virupaksha and Mallikarjuna temples of the queens of Vikramaditya II, in which a projecting gable is added to the front of the tower. The Papanatha temple, apparently of about the same period, in spite of the introduction of a row of miniature cells, belongs to the Vesara series (pp. 17-18).</p>
+<p>12. The setting forward of the middle portion of each face is first seen in the Navalinga and Kallesvara temples at Kukkanur, the dates of which are unfortunately not known. In these temples we also find a change from rounded to sloping-ended corbels, remarkably similar to that which marked the change from Pallava to Chola work in the Dravida style, evidently at about the same time (p. 20).</p>
+<p>13. In Kadamba architecture also we find the successive introduction of the square sikhara, the projecting gable in front of the tower and the setting forward of the middle portion of each of its faces (pp. II-12).</p>
+<p>14. The Chalukyan Vesara and the Kadamba styles seem to have been absorbed by the Chalukyan Nagara style in its further development, resulting in the elaborate and ornate style of the Hoysalas (p. 20).</p>
+<p>I5. The Kodumbalur temples have been connected with the temples of Mahendravarman I through the Valaiyankuttai Ratha, and have been compared with the Pallava- Chola transition temple at Bahur and with the Chalukyan Navalinga temple at Kukkanur (pp. 8-10 and 20).</p>
+<p>16. Though the Papanatha and Virupaksha temples at Pattadakal bear inscriptions that seem to indicate that their architects had come from the south, by which must presumably be meant the Tamil country, they form part of the Chalukyan Vesara and Nagara series respectively, not of the Dravida series. Nor can we find any feature in them that definitely indicates influence by the Dravida style. Taken in conjunction with an inscription at Peddavaduguru in the Gooty taluk of the Anantapur District and with Vikramaditya’s recorded admiration of the Kailasanatha temple at Conjeevaram, the conclusion seems almost unavoidable that these architects were Tamil, especially Sri Gunda who built the temple of Virupaksha (pp. 18-20).</p>
+<p>17. Judging from the epithets applied to him in the inscriptions, Sri Gunda seems to have been a man of outstanding power and ability, and we suggest as not unlikely that he (or possibly some other Tamil architect at the Chalukyan court at about this period) may have been not only an architect but also the author of the Manasara. Coming from the land of the Dravida style of architecture such a man would find himself among temples of the other two styles therein mentioned, which would not only provide the materials for such a work but also would be particularly likely to suggest the desirability of undertaking it. The iconography of the Manasara clearly indicates its southern origin (pp. 7 and 21-22).</p>
+<p>In conclusion we would emphasise that few if any of the facts of this paper are new. Apart from a speculation to which we have been led as to the authorship of the Manasara, all that we have done is to bring well-established facts into relation with one another in the light of a literal translation of a passage in the Manasara, and to point to their logical conclusion regarding the identification of the Nagara, Vesara and Dravida styles, and to the chronological relation between the Dravida and the Chalukyan N agara, the early development of whick we have had to follow in some detail. Fresh study of the original monuments is needed finally to establish or refute our conclusions and, whatever their result, we believe that detailed work on the evolution of motifs within each of the two Chalukyan styles and on the relation of these styles to one another, would make possible the dating (by reference to this evolution) of many temples, the age of which remains at present largely a matter of conjecture. When, in addition, similar work is done on the various other local divisions of the Vesara style, we believe that a flood of new light will be thrown on Indian Archaeology by the increase in precision that will thus be made possible.</p>
+<p>PLATES.</p>
+<p>The figures in the plates, with the exception of pl. i fig. 2 which is froma photograph supplied by Fr. Heras, S.J., have been drawn from the sources mentioned in the text or from original photographs. They necessarily include much detail that is irrelevant to the matter they illustrate and it has unfortunately not always been possible to get this represented with perfect accuracy especially when, as in the case of pl. ii, fig. 2, the clearness of the original left much to be desired.</p>
+<p>PLATE I. 1. Dravida temple with octagonal sikhara: the Shore Pagoda at Mahabalipuram. 2. Kadamba (? Nagara) temple: simple form without sikhara and without gable in front of vimana. Kodikoppa, Dharwar District. 3. Chalukyan Vesara temple, one of the Mahakutesvara group. 4, The so-called Arjuna Ratha, Mahabalipuram. 5. The Valaiyankuttai Ratha, Mahabalipuram. 6. Temple at Kodumbalur, Pudukkottai State. BULL., MADRAS GOVT. MUS. (N.S.) G.S. III (1) PLATE I fant]</p>
+<p>a Vy</p>
+<p>Sibi OHOD EU) ve ea SAT Tiee Sn, oy} ar Srarnie ermine ie! Gllhd de wew, eis ESS: etalewalevatevalciacialeestatsc</p>
+<p>Fa tay Sinrrincmnc emia Sock a m3 A Fa Ce alCealeys'eN</p>
+<p>ST &lt;P NV ON Ecce (epiat O eees Ao wee Te eiat ie (RRR SL Pn Eo a Rf ZEN Cape aT = = 8 =</p>
+<p>=r ral A [By r yrs</p>
+<p>TEMPLE ARCHITECTURE,</p>
+<p>PLATE II. . Top of vimana of the Mahakutesvara temple near Badami. showing octagonal sikhara; before A.D. 601. Vimana of the Sangamesvara temple, Pattadakal, showing square sikhara;</p>
+<p>between A.D. 696 and 733. . Vimana of the Virupaksha temple, Pattadakal, showing addition of projecting gable in front; between A.D. 733 and 746. . Vimana of the Kallesvara temple, Kukkanur, showing later modifications in the still essentially square sikhara and reduced emphasis on the tiers of cells 3 date not definitely known. 5. Corbel from porch of the Mahakutesvara temple, near Badami. Corbel from porch of the Malegitti-Sivalaya temple, Badami. Corbel from temple No. 10, Aihole (Vesara), very similar to if not identical with those of the interior of the Malegitti-Sivalaya temple, Badami. Corbel from the Virupaksha temple, Pattadakal. 9 and 10. Two types of Pallava corbel found at Trichinopoly, Mahabalipuran, etc. Corbel of Pallava-Chola transition period, Bahur. Typical corbel of Early Chola Period. Group of Early Chola corbels from over a corner pilaster of the great temple at Tanjore. Group of Chalukyan corbels from over a pillar of the Kallesvara temple, Kukkanur.</p>
+<p>a me i t T i TSAR ROLAL A e! Bat ey PL &gt; Le ee oe O74</p>
+<p>13 14</p>
+<p>TEMPLE ARCHITECTURE. AGENTS FOR THE SALE OF MADRAS GOVERNMENT</p>
+<p>PUBLICATIONS</p>
+<p>In India Ram Naraww Lat, Bookseller, etc., x, Bank Road, Allahabad. Tue BAncaLors Printinc ann Pusiisuinc Company, Lip. “Lake View,” Mysore Kead, Bangalore City. © The Superintendent, Government CentraL Book Depot, Bangalore. Tue Invran Boox Suopr, Benares City, D. B. Tararorevara Sons &amp; Co., Bombay. Tuacker &amp; Co. (Lrp.), Bombay. N.S. Wagus, Circulating Agent and Bookseller, No, 6, Tribhuvan Road, Girgaon, Bombay., THE Book Company, Calcutta, Burrerwortu &amp; Co.(Lrp.), 6, Hastings Street, Calcutta. R. Campray &amp; Co., Calcutta, The Managing Director, Kamata Book Deport, Lrp., 1g, College Square, Calcutta. ‘ ' Tracker Srink &amp; Co,, 3, Esplanade East, Calcutta. Sampson Wintiam &amp; Co., Booksellers, etc., 1a7-B, The Mall, Cawnpore, Tue Oxrorp Boox anp Stationery Co., Kashmere Gate, Delhi, ~ Ramakrisuna &amp; Sons, Lahore (Punjab),, Tue PROPRIETOR, Tue Punjas Sanskrit Boox Dzrot, Saidmitha Street, Lahore unjab).. Tue Curistian Lirerature Socrery ror Inpia, Post Box No. sox, Park Town, Madras, Crty Boox Company, Post Box No. 283, Madras. C. Coomaraswamt Narupvu anp Sons, 27 and 35, Chinnathumbi Street, Madras, Hicarnsotuams (Lrp.), Mount Road, Madras. The Managing Agents, Toa Law Printing Housm, rz, Mount Road, Madras. G,. A. Naresan &amp; Co., Madras. P, R. Rama Iver &amp; Co., Madras, P, Varavacuarr &amp; Co,, Booksellers, 8, Lingha Chetti Street, Madras. Agent, Tue Sourn Inpta Sarva-SrippHanta Works Puaisuine Society, Lrp,y 6, Coral Merchant Street, Madras. , PEtEy t Do Sar : Geert Editor of “Grama Paripalana,'’ Morrispet, Tenali, E. M. Goranakrisuna Kone, Pudumantapam, Madura (Madras). — M, Sxsuacnaram &amp; Co,, Proprietors, The Hindu Press, Masulipatam (Madras). ‘ ues. Tur Mopern Stores, Salem (Madras). Tux SRiviLLiruTruR Co-opgrative Trapinc Union (Lrp.), Srivilliputtur (Madras), _ ~; Mantam Brog., Booksellers, etc., Railway Station Road, Tanjore (Madras). S. Krisunaswami &amp; Co. Teppakulam Post, Trichinopoly Fort (Madras), L._ VarpvanaTHA Ayyar, Law Bookseller, Teppakulam P.O., Trichinopoly (Madras). — A. VenxatasunBan, Law Bookseller, Vellore (Madras). P,N. Swaminatua Sivan &amp; Co,, Commission Agents, Booksellers, etc.,, Pudukkottai State, Tue Internationa Book Service, Booksellers, etc,, Poona 4, MonantaL Dossannat Suan, Books Agent, Publisher and Printer, Rajkot, Tre Booxrovers’ Resort, Booksellers and News Agents, Taikad, Trivandrum,</p>
+<p>NOTICE Official publications may be obtained in the United Kingdom either direct from the office of the High Commissioner for india, India House, Aldwych, London, W.C. 2, or through any bookseller.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0033.jpg" alt="Page 33 of the scan: a picture, a plate or a page with little text." loading="lazy" width="867" height="1213">
+<figcaption><strong>Scan page 33.</strong> Page 33 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 1–34 of the <a href="https://archive.org/details/TempleArchitecture">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p3-1">
+<p>Suprabheddgama, Adhyiya 30, vw. 40-42. aera J weaaatse J 7 [Skt.] ! anaaag ste sifiteaa: ayy i 40 0 at aa Fa Hat a Parga [Skt.] Ft [Skt.] ASA AAA Ml 41 [Skt.] Hans swwera ad gases aq [Skt.] agus aes ame Ragq_u 42 tl angotsédham tu kartavyam ardhangam tu na karayét dvarabheda-midath prdktarh jatibhédamatah érinu [Skt.] 40 [Skt.] kanthidarabhya vrittam yattat ké(vé) saramiti smritam [Skt.] 41 T grivamarabhya chasht@sram vimanath dravilakhyakam sarvath vai chaturasram yatprasidam nagarath tvidam [Skt.] 42 [Skt.] 1The earliest surviving free-standing temples in the Dravida style are at Mahabalipuram (Seven Pagodas). All are simple shrines without any subsidiary structures, One is ‘‘ quadrangular from the base to the top” but is unlike any other known temple and is undoubtedly modelled on a thatched hut of a type illustrated in the sculptures on the railing of the Amaravati stiipa, No later temple seems to have been constructed on this model, though in Bengal a somewhat different type of thatched hut seems to have formed the prototype of a distinctive style (see Gangoly, “ Indian Architecture,” pp. 23-24, fig. 36). The others are all in true Dravida style but of two different shapes, two equal sided with octagonal sikhara, and two longer in one direction than in the other with barrel-roofed sikhara, one of these latter being apsidal at one end like a Buddhist chaitya hall. In later temples the former shape was adopted for the vimana and the latter for the gopuram. It is obvious that the above quoted definition can only apply to the former.&#160;<a class="footnote-backref" href="#fnref:p3-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p4-1">
+<p>See Havel, ‘* A Study of Indo-Aryan Civilization”, page 89,&#160;<a class="footnote-backref" href="#fnref:p4-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-1">
+<p>Manasira, Adhydya 18, lines [Skt.] qareeqhiaded agist waATTHA_ [Skt.] 45 1 qa sei ay wares: qeadgd sf a Seta at 1460 qaiaieia(fs) Taal) I ae sewanfsaa_t Fo [Skt.] aT 147 Teaneeqaded gorse) vA ae Bah [Skt.] A [Skt.] 48h TOMI [Skt.] AT [Skt.] aaa aad ate aearet Gra 049 qqaeleseat eaigaties leaner aaa Warm aPsaaT lt 50 1&#160;<a class="footnote-backref" href="#fnref:p5-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-2">
+<p>miilidi-sttipi-paryantath védasrath-chayataSrakanh [Skt.] v. 45 ot dvyasrath-vrittakritimn vitha grividi-sikhara-kritih&#160;<a class="footnote-backref" href="#fnref:p5-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-3">
+<p>stfipika-traya-samyuktamh dvayath va chaikaméva [Skt.] v. 46&#160;<a class="footnote-backref" href="#fnref:p5-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-4">
+<p>chaturagrakritim (ti) yas (yat)tu nagaram tatprakirtitam&#160;<a class="footnote-backref" href="#fnref:p5-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-5">
+<p>mfilagrath vrittamakaram tadvrittayataméva va [Skt.] v. 47&#160;<a class="footnote-backref" href="#fnref:p5-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-6">
+<p>grivadi-stiipi-paryantamn yuktatho (-ktydtha) tadyugasrakam&#160;<a class="footnote-backref" href="#fnref:p5-6" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-7">
+<p>vrittasyagré dvyasrakath tadvésari (-ra) namakath [Skt.] v. 48&#160;<a class="footnote-backref" href="#fnref:p5-7" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-8">
+<p>millagrat stipi-paryantath a(cha)shtasrakath va shadasrakam&#160;<a class="footnote-backref" href="#fnref:p5-8" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-9">
+<p>tadagrazh chayatam vapi grivasyadhé yugisrakam [Skt.] v. 49&#160;<a class="footnote-backref" href="#fnref:p5-9" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-10">
+<p>pirvavachchirdhvadésath syad-drividam parikirtitam 100 samaSrakasikhdyuktatn chayamé tachchhikhatrayam [Skt.] v. 50 IeA&#160;<a class="footnote-backref" href="#fnref:p5-10" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p6-1">
+<p>See T. Ganapati Sastri ‘‘ The Silparatna by Sri Kumara,” Trivandrum Sanskrit Series, No, lxxv., Preface, p. 2,&#160;<a class="footnote-backref" href="#fnref:p6-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p6-2">
+<p>Silparatna, 16th adkyaya, vv. 50-53.</p>
+<p>wee eee ne NB: [Skt.] M50 1</p>
+<p>Fae yA TE BA at</p>
+<p>yarns sgumssiga sasT_</p>
+<p>yer TEAIstal Vlora Fat</p>
+<p>TS [Skt.] 51 II</p>
+<p>(continued on next page),&#160;<a class="footnote-backref" href="#fnref:p6-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>His confusion is more easy to understand when it is remembered that he wrote before the days when maps eame to be generally used. Even if he had been on pilgrimage to the north he would not readily be able to picture the lay-out of his route and the country through which he passed as we can to-day,&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-2">
+<p>on can oo +</p>
+<p>Sa AaASIay Aaa HAT i} 44 Sarvani sarvadeseshu bhavantityapi kechana [Skt.] 44 [Skt.] 3A Dictionary of Hindu Architecture”, pp. 303-316; ‘‘Indian Architecture according to Manasara- Sil pasastra *, pp. 180-181.&#160;<a class="footnote-backref" href="#fnref:p8-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-1">
+<p>Acharya appears to have been seriously handicapped by lack of familiarity with southern tradition, for he translates chap. xxxii, lines 11-12 as—;</p>
+<p>11. Kartikeya (of the seven mothers) should be (installed) in the south and Ganesa in the south-west.</p>
+<p>12. Subrahmanya should be installed in the west and the goddess Jyeshth@ in the north-west,</p>
+<p>As the names Kartikeya and Subrahmanya are respectively the northern and southern appellations of a single deity this reading is self-contradictory. In line 11 of the Sanskrit text, however, there is no mention of either name, but only of the Saptamatrikas, the Seven Mothers, represented in southern sculptures from Pallava times onwards and the object of a well known southern cult, the proper location of their temple being, as stated, always southerly. We may also point ont that the name Kartikeya implies six mothers, not seven. [Skt.] 3She is regarded as the elder sister of Lakshmi. belong to the latter part of the early Pallava period.&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>See O.C. Gangoly, ‘* Indian Architecture ’’ pp. 23-24, fig. 36 ; also above, p. 2, footnote 1,&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-2">
+<p>Arch, Suro. Ind. (New Imp. Ser.) XLII.&#160;<a class="footnote-backref" href="#fnref:p10-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-3">
+<p>Longhurst, ‘‘ Pallava Architecture, Pt. IL” AZem, Arch. Surv, Jud. No. 33, Pt. IL, p. 28, pl. xvii, fig. a,&#160;<a class="footnote-backref" href="#fnref:p10-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>Apart from monolithic shrines too small to bear pilasters, of which there are several on the shore at Mahabali. puram, Atiranachanda’s Mandapa at Saluvankuppam is the only exception with which we are acquainted and this, as Longhurst points out, is so primitive in appearance that it must be presumed to be a later modification of an early monument, _&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-2">
+<p>We are indebted to Miss C. Minakshi, Research Student in the Department of Indian History of the University of Madras, for photographs of these temples. fortunately to be lacking, especially for the earlier temples. A small flat roofed Jain basti&#160;<a class="footnote-backref" href="#fnref:p11-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>The Kodumbalur Inscription of Vikramakesari.” Journ. Or. Res., Madras, 1933, pp. 1-10, 1 pl.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>#€The Victory of Bhuti Vikramakesari over the Pallavas.” Journ, Roy. Asiatic Soe., 1934, Pp. 33-34.&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-3">
+<p>See Cunningham, ‘‘ Report of a Tour in the Central Provinces in 1873-74 and 1874-75.” Arch. Suro. Ind. Rep. TX, 1879, pp. 41-47, pl. x-xi; and ‘ Report of Tours in Bundelkhand and Malwa in 1874-75 and 1876-77,” Arch. Surv. Ind. Rep. X, 1880, pp, 60 and 81-8o, pl, xx and xxii-xxx ; Gangoly, ‘Indian Architecture”? pl. xxiv and xxiv (a) ; Coomaraswamy, “ History of Indian and Indonesian Art,” fig. 151.&#160;<a class="footnote-backref" href="#fnref:p12-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>All references to illustrations of Kadamba temples relate to Moraes’ ‘* Kadamba Kula.”&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>In A.D. 1113, according to Narasimhachar, See ‘The Lakshmidevi Temple at Dodda Gaddavalli,” Afysore Archaeological Series—Acrhitecture and Sculpture in Mysore, No. iii (Bangalore, 1919), p. iii (introductory note),&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Arch, Suv. Ind. (New Imp. Ser.) Vol. XLII, Caleutta, 1926.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>Longhurst (‘' Pallava Architecture”? Pt. 1., Wem. Arch. Suro. Ind. No. 17, Pt. 1, p. 5) points out that this inscription includes the word A/ah@malla, by which Narasimhavarman I, was alsoknown. This is strongly suggestive evidence but is not conclusive as any conqueror might be figuratively described as a great wrestler with his enemies,&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>That there were earlier temples of some sort is certain, for Mahendravarman I has left an inscription in his cave temple at Mandagapattu in S, Arcot District (Zpigvaphia Indica, XVII, pp. 15-17) which clearly implies that temples were then ordinarily built of ‘* bricks, timber, metals and mortar’. But none of them survive, though they are represented by stone pillars, one of them inscribed, built into the Pauryami maydapa of the Ekambaranatha temple at Conjeeveram (Jouveau-Dubreuil, ‘fConjeeveram Inscription of Mahendravarman I”, Trichinopoly, 1919). But this only pushes the date back one generation, And if such old temples existed in the Pallava country it is probable that they existed likewise in other parts of India also. It is thus impossible to bring them into the argument, though their probable if not certain existence must never be forgotten. ? Progress Reports of the Archeological and Epigraphical Branches of the North-west Provinces and Oudh Circle for 1891-92, p. 2.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>The date of this temple is indicated by coins found within it.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Also fig. 2 of his ‘* Ancient Temples of Aihole.” Az, Rep, Arch. Surv. Ind., 1907-08, p. 198, which brings out the prolongation of the lintel very clearly.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>Report of a Tour in the Central Provinces in 1873-74 and 1874-75" Arch. Surv. Ind. Rep. 1X, 1879, p. 43. 1Jouveau-Dubreuil ‘' Paliava Antiquities ” I (Probsthain &amp; Co., London, 1916), pls. xvi, xviii and xix; 3 ‘* Archeo. logie du Sud del’ Inde” TI (4, Mus. Guimet, Bibliothéque d'Etudes XXVI}, pl. xxiii.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Cousens’ illustrations of the Mahakutesvara temple, though they show niches without the double arched torana, are unfortunately insufficient to prove that no examples are to be found init, Should this occur they would antedate the reign of Mahendravarman I, in which case the more probable presumption would be that the Pallavas and not at Badami (see above, p. 12).&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Also on the exterior of the Visvakarma (Buddhist) cave at Ellora. See Wauchope ‘Buddhist Cave Temples of India’’, pl. xlvii- —-&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>Line 1—Svasti Sri-Silémud dara, 3) 2—Marman [Skt.]&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>[Skt.] (ryya) ra Chattara-Reva</p>
+<p>4—di-Ovajjar tehka— &gt;) Sha dige madidor.&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-4">
+<p>Indian Antiquary, x, p. 171, footnote [Skt.] #* Line 1.—Svasti Vikramaditya Sri—&#160;<a class="footnote-backref" href="#fnref:p20-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-5">
+<p>[Skt.] 3-—yard dégulaman ma(ma)dida siitradhari—</p>
+<p>4.—Sri-Gundan anivaritachari—&#160;<a class="footnote-backref" href="#fnref:p20-5" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-6">
+<p>5-—ge Miime-perjjerepu pattamu Tribhuvandchari— », 6.—-yendu pesar-ittu prasidan-geyda pri(pri) dhi(thi) [Skt.] 1. 7.-—binnanigala balligavartte illa désiga— &gt;, 8.—-na kavarddulidorge pariha [ra*Jm ..&#160;<a class="footnote-backref" href="#fnref:p20-6" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Line 1.--Svasti Sri Vikramaditya— », 2.—bhatdrars=m miime Karthchiyan—=miime para—&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>3.—jisidora Sri Lokamahadéviyara— +) 4.--i LokéSvara madida siitradharige&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-3">
+<p>[Skt.] geyda-balikke f visha— », 6.--yada vinnanigala balligavartteyan=uli.&#160;<a class="footnote-backref" href="#fnref:p21-3" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-4">
+<p>7.—pida achariya pesarivan=arimi.&#160;<a class="footnote-backref" href="#fnref:p21-4" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-5">
+<p>&#36;.—Svasti Sri-Sarvvasiddhi-achari Sakalagunagraya.&#160;<a class="footnote-backref" href="#fnref:p21-5" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-6">
+<p>[Skt.] (pura)vastu-pitimahan Sakala-nishkala-si— 3, 10. kshmatibhashitan va(va) stu-prasida-yanasanasa(Sa) yaoy [Skt.] na-manimakuta-ratnachiidamani te[m]kana di— 1) 12. Seya siitradhari.&#160;<a class="footnote-backref" href="#fnref:p21-6" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>styles, but not of the Nagara (pp. 1-4).&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>Archéologie du Sud de 1’ Inde I. p. 179.</p>
+<p>? The Suprabhedagama omits the hexagonal form and we know of no surviving example of it.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
