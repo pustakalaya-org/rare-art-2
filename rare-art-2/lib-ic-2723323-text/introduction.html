@@ -1,0 +1,634 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-2/rare-art-2/lib-ic-2723323-text/introduction.html">
+<link rel="prev" href="abbreviations.html">
+<link rel="next" href="chapter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e2593b059a"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A History of Fine Art in India and Ceylon: From the Earliest Time to the Present Day (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hellenistic-sculpture-of-gandhara.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE HELLENISTIC SCULPTURE OF GANDHARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Chapter IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-painting-mediaeval-and-modern.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. HINDU PAINTING, MEDIAEVAL AND MODERN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="criticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+CRITICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>But when the knowledge of their meaning comes to one who feels the divine in all religions, then they will be found to make appeal to the higher aestheticism, to the sense of moral beauty, with a force never to be divined by minds knowing nothing of the Orient and its thought . . . as they multiply before research, they vary and change : less multiform, less complex, less elusive the moving of waters, than the visions of this Oriental faith . ..</p>
+<p>The stranger, peering into its deeps, finds himself, as in the tale of Undine, contemplating a flood in whose every surge rises and vanishes a face—weird or beautiful or terrible— a most ancient shoreless sea of forms incomprehensibly interchanging and intermingling, but symbolizing the protean magic of that infinite unknown that shapes and reshapes for ever all cosmic being.’ I do not profe.ss to understand the ‘ higher aestheticism ’, and am thoroughly con­ vinced that sculpture and painting which sacrifice aesthetic essentials to symbolism in so far abandon their claims to be regarded as works of art.</p>
+<p>A composition including misshapen, monstrous, unbalanced forms may still in virtue of its quality as a whole compel the admission of its right to a place, even to a high place, in the kingdom of art, but if it succeeds in doing so, the success is won in despite not in virtue of the inartistic conceptions which deface it.</p>
+<p>It would be futile to attempt to fix in a scale of precedence the relative rank of Relative the art of India as compared with that of other countries in Asia, not to speak of</p>
+<p>Hindu art turope.</p>
+<p>Uach has its merits and defects.</p>
+<p>So much ma)' be affirmed with confidence, that Indian art does not deserve all the scorn heaped upon it by Professor Westmacott or all the praise lavished upon it by Mr. Havell.</p>
+<p>Truth, as usual, lies somewhere between the extremes.</p>
+<p>Sir C. Purdon Clarke was not far wronowhen he wrote : ‘ I, whilst giving Indian art a good place among the arts of the wmrld, do not place it in the first rank, except for its eminent suitability to its country and people.’ ^</p>
+<p>The judgement of M. Le Bon, that Indian art is distinguished by ‘ striking Originality originality’, may, I think, be accepted.</p>
+<p>Notv/ithstanding the endless diversity of races, creeds, customs, and languages, India as a whole has a character of her owm w'hich is reflected in her art.</p>
+<p>peculiar people necessarily produces a peculiar and essentially original art.</p>
+<p>India, of course, has borrowed many things from abroad during the long course of the ages, but it is a trite observation, easily proved by many instances, that she always so transmutes her borrowings as to make them her owm.</p>
+<p>Such transmutation is equivalent to originality.</p>
+<p>The originality of Indian art is, perhaps, most conspicuous in architecture, Originalitv a subject treated only cursorily in these pages.</p>
+<p>No evidence apparently exists to orarchiiecsuggest the foreign origin of any of the main types of Indian buildings prior to the Muhammadan conquest.</p>
+<p>The effect of that conquest upon architecture wvas lasting because the Muhammadan government endured for centuries and set the fashion to its subjects.</p>
+<p>But all the old Hindu styles seem to be indigenous, evolved ultimatel)' from wooden and bamboo structures, w'ith brick as an intermediate stage.</p>
+<p>The forms<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">1</a></sup></p>
+<p>of column and capital, borrowed from Persia freely, and from Greece to a more limited extent, were always used merely as decorative details of buildings, which continued to be essentially Indian in plan and elevation.</p>
+<p>Sculpture, too, if the semi-foreign styles of Asokas reign and the Gandharan Originality excluded, owes little to foreign models.</p>
+<p>The strong effort continued for of sculpture, several centuries on the north-western frontier to acclimatize Greek forms and technique failed in the end, and the alien style was swamped by the native.</p>
+<p>Ih e lineal descendants of the Gandhara school must be sought in the Far East, not in</p>
+<p>India.</p>
+<p>Greek artistic canons and rules of proportion never succeeded in making headway against the strong current of ancient Indian tradition.</p>
+<p>Hindu sculpture, whatever may be thought of its intrinsic quality, continued to be Indian on the whole, guided by Indian not Greek principles.</p>
+<p>The foreign influences, Assyrian, Persian, or Greek, had merely superficial effect, chiefly traceable in decorative details.</p>
+<p>The fragmentary nature of the record of painting makes it more difficult to Obscurity of judge how far the Indian forms of that art are original.</p>
+<p>We may suspect foreign, history of especially Persian, elements in the art of Ajanta and Sigiriya, but suspicion is far paintin^.</p>
+<p>removed from proof, and proof is lacking. The close relation between the sculptures and the paintings of the Western Caves supports the view that the paintings are indigenous, but no definite conclusion can be formulated because materials for tracing the antecedents of the early Indian and Ceylonese paintings do not apparently exist.</p>
+<p>Perhaps detailed study of the recent discoveries in Chinese Turkistan may throw more light on the obscure question of the origin of Indian painting.</p>
+<p>Indian art, on the whole, is the slave of religious tradition, and it is this Indian fine</p>
+<p>^&gt;«t^eniable fact which gives plausibility to the thesis that India is destitute of fine art. rel^ous*^</p>
+<p>Works of fine art in ^hat country may be considered as by-products of religious emotion, the creations oTmen whose genius was strong enough to mould traditional emotion.</p>
+<p>forms into an expression of itself.</p>
+<p>Art for its own sake did not, and does not now, interest the Hindu.</p>
+<p>The enormous mass of Indian literature, whether in Sanskrit or any other language, does not contain, I believe, a single treatise on the aesthetics of plastic and pictorial art, and thus presents a marked contrast to the literature of China, which is rich in ancient works dealing with aesthetic criticism. A few pages written by Abul Fazl, a Muhammadan author of the sixteenth century, dealing with the introducticn of Indo-Persian painting by Akbar, and some confused notes on</p>
+<p>Buddhist imaee-makers bv Taranath, a Tibetan historian of the seventeenth century, constitute the whole of India’s contributions to the literature of art.</p>
+<p>The Hindu</p>
+<p>Siipa-kistras are primarily codes of ritual rules, supposed to be revelations from heaven, designed to ensure the construction of buildings with due regard to religious and astrological requirements, and to prevent irreverent representations of the gods.</p>
+<p>Their u.se as guides to aesthetically correct construction and composition is secondary and incidental.</p>
+<p>The Hindus always present an aesthetic principle in the guise of a religious precept.</p>
+<p>But, although nearly all Indian art is religious, it is a mistake to suppose that St)leafuncstyle was dependent on creed.</p>
+<p>Fergusson's cVdssicd. H isiory o f Indian Arc/iitcciure lion of time and is grievously marred by the erroneous assumption that distinct Buddhist, Jain, and place, not of Hindu styles existed.</p>
+<p>Style, which M. Le Bon regards as an affair of race, is more conveniently considered as a function of time and place, varying according to the date and locality of the work.</p>
+<p>There is no such thing, for example, as a Jain style of architecture.</p>
+<p>The stupas of the Jains were indistinguishable in form from those of the Buddhists, and a Jain curvilinear steeple is identical in outline with that of a Brahmanical temple.</p>
+<p>Works of art, including architecture, .should be classified with regard to their age and geographical position, not according to the creed for the service of which they were designed.</p>
+<p>The arrangement of the following chapters is based on that principle, a small exception being made in the case of the monotonous mediaeval Jain sculptures, which for convenience are treated together without distinction of age and place.</p>
+<p>The varying practical requirements of the cult of each religion, of course, had Limited an effect on the nature of the buildings required, for particular purposes.</p>
+<p>For instance, the church or ‘ chaitya-hall ’ w'as of use to Buddhists only, and consequently al-rforms. is a purely Buddhist form.</p>
+<p>But any given church would be built in the style of its age and country.</p>
+<p>Similarly each religion had Its own fashion of representing deities, but a Buddhist Bodhisattva, .saj', of the twelfth century would be modelled in the same style as a Brahmanist Vishnu from the same region.</p>
+<p>The connexion between art and religion in India being so close, and the The three references to the three principal Indian religions—Buddhism, Jainism, and Brah- Indian relimanical Hinduism—being necessarily frequent in the course of this work, readers not versed in the history and peculiarities of Indian religions may welcome a few words of explanation concerning them In their relation to art.</p>
+<p>The last-named religion— Hinduism—really is the oldest of the three, sending^down some of its roots into the Vedas, while others penetrate deeply into hidden strata of aboriginal belief Historically, both Buddhism and Jainism, which, as systems known to us, both date from 500 1!. c. in round numbers, may be regarded as offshoots or sects of Hinduism. The earliest monuments of art, however, happen to be Buddhist, and so Buddhism has the first claim to our attention.</p>
+<p>Gautama, the Sage of the Sakyas, the founder of historical Buddhism, as Buddhism: a philosopher accepted the current Indian ideas concerning rebirth, laying special monasteries. stre.ss upon the miseries inseparable from the continuance of the chain of existence, As a moralist he taught a system of lofty ethics.</p>
+<p>His teaching, doctrinal and ethical. was entrusted to an Order of begging friars and nun.s, which developed quickly into a highly organized and powerful .Society or Church, full of missionary zeal, whose operations extended in due course as far west as Epirus and Gyrene, and as far east as Japan.</p>
+<p>From the third century before to the fourth century after Christ Buddhism was the predominant, although never the sole, Indian religion, in possession of enormous influence exercised by a disciplined hierarchy and supported by the immense wealth of innumerable monastic foundations.</p>
+<p>Those institutions, comparable in riches and dignity with the greatest abbeys of mediaeval Christendom, became active centres of learning and art, enlisting</p>
+<p>915 the services of artists of all kinds for the worthy decoration of the sacred buildings and the celebration of worship with becoming splendour.</p>
+<p>The most prominent external feature of the Buddhist cult being the veneration Relic-worof relics, multitudes of domed cupolas (variously called stupas, dagabas, chortens, or ‘ topes ’) were erected for the safe custody of the relics, and surrounded with accessory structures upon which all the resources of art were lavished without stint. The monasteries and churches, whether excavated in the rock or structural, were equally ornate.</p>
+<p>All classes of Buddhist buildings have yielded a rich harvest ot works of art.</p>
+<p>In early times Buddhist artists abstained deliberately from attempting to I'nodel Thelikeness depict the likeness of the founder of their religion, but about the beginning of the of Buddha. Christian era his effigy was brought into common use, and soon became the leading feature of Buddhist decoration.</p>
+<p>The later Buddhism of the ‘ Great Vehicle kind, which delighted in the niuhiplication of countless images, differed fundamentally in many ways from the earlier or ' Little Vehicle ’ schools.*</p>
+<p>But all schools alike agreed in venerating the memory of Gautama, the Budelha, or Enlightened One. The personal enthusiastic devotion thus roused converted a system of cold philosophical and ethical doctrine into a religion cherished with passionate fervour.</p>
+<p>1 he greater part of the remains of Buddhist art is the work of votaries of the ‘ Great Vehicle’, and is mainly concerned w'ith the expression of devotion to the person of Buddha, to his Law, and to his Church.</p>
+<p>The development and diffusion of that art were effected by the monastic Order.</p>
+<p>The philosophical doctrines of Gautama might be thought to involve inevitably Cheerfulness of ^ religion of unhappy gloom and despairing pessimism as cheerless as the austerest practice they never had that effect, nor have they now Buddhism, in Burma, where the i^uddhist population is reputed to be the happiest people upon earth.</p>
+<p>It would take too long to explain the why and the wherefore, but the fact is certain.</p>
+<p>Every scene in the relief sculptures of Bharhut or .Sanclh and in the ],aintings of Ajanta is full of the joy of life, and proves that the Buddhist Indians of the olden time knew the preciousness of happiness.</p>
+<p>Popular Buddhism then, as now, Avas not exactly the same thing as the Buddhism of the scriptures.</p>
+<p>I he worship of the Yaksha sprites, the Naga water-spirits, and their female consorts, played in ancient Indian Buddhism a part similar to that played by the worship of the Nats in Burma at this da&gt;-.</p>
+<p>For the full understanding of Indian Buddhism the works of art are authorities as important and essential as the writings.</p>
+<p>The cognate and yet fundamentally distinct religion of the Jains may be more Jainism. briefly dismissed.^</p>
+<p>The saint named Mahavira occupies in Jain estimation a position similar to that which Gautama Buddha holds among the Buddhists, and was contemporary wdth him for some years.</p>
+<p>Mahavira, however, does not seem to have<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">2</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">3</a></sup> exercised personal magnetism ecjual to that of his rival.</p>
+<p>Jain veneration is still shared by Mahavira with his predecessors, whereas Buddhists have long ceased to trouble themselves about the ‘ former Buddhas’.</p>
+<p>Like the Buddhists, the Jains had a monastic organization, but it never attained power equal to that of the Buddhist Order.</p>
+<p>The Jains, who still number considerably more than a million in India, belong for the most part to the mercantile castes and reside chiefly in Rajputana and the Western provinces.</p>
+<p>I'heir religion has thus shown more tenacious vitality within the limits of India than Buddhism, which died out in the land of its birth many centuries ago.</p>
+<p>On the other hand, the Jains have exhibited little missionary zeal, and their creed never made any considerable conquests outside of India.</p>
+<p>In the early centuries of the Christian era they were far more influential than they are now, and in the South their religion appears to have been at one time, perhaps even predominant.</p>
+<p>In ancient times they venerated relics and erected slftpas for their custody exactly in the same way as the Buddhists did, and we know accurately from the Mathurii relief sculptures what their slftpas were like, but, so far as I am aware, no monument of that class now standing has been recognized as Jain.</p>
+<p>In the domain of art the most notable achievements of the Jains are the exquisite Jain art. marble temples of Mount Abu, built in the local ‘ Gujarat’ style.</p>
+<p>The Jain temples in Mysore are almost equally ornate in a different fashion.</p>
+<p>Illustrations of both will be found on subsequent pages.</p>
+<p>A peculiarity of Jain architecture is the massing of an enormous crowd of temples into a confined space, as at Palitana in Kathiawar and other places.</p>
+<p>The individual buildings are in the st)de of their age and locality. Jain figure-sculpture is enslaved by ritual tradition so completely as to leave hardly any scope to the genius of the individual artist, and is much the same at all times and places.</p>
+<p>It would, consequently, be difficult to specify even one Jain image as obviously deserving to rank as a work of creative fine art.</p>
+<p>The gigantic colossi of .Sravana Belgola and Kanara are, perhaps, the most artistic specimens of Jain sculpture.</p>
+<p>The extant Jain statues, being usually those dedicated by members of the LJigambara sect, who affected nudity, are naked and unashamed.</p>
+<p>I'he Jain monastic institutions, although not indifferent to learning, never became centres of art-teaching like those of their Buddhist rivals.</p>
+<p>Hinduism, from one point of view the religion and from another the complex Hinduism, social system taught and regulated by the Brahman caste, is of immemorial antiquity. Ever in a state of incessant movement and change, like the ocean it yet remains the same, ready and able to engulf the creeds, customs, and rituals of weaker systems. Buddhism and Jainism, both heretic sects as regarded from the orthodox Brahman standpoint, struggled against their destiny for long ages and in the end succumbed. The beginning of the marked Hindu revival may be dated in the fourth century after Christ.</p>
+<p>From that time until the closing years of the twelfth century, when the fierce Muslim raiders quenched in blood the light of Buddhism in its last Magadhan stronghold, the teaching of the Brahmans steadily gained ground, so that Buddhism in its later stages became almost indistinguishable from Hinduism, more especially in its Saiva form. Hindu art.</p>
+<p>Brahmanical Hindus, having no use for stupas and churches, did not erect buildings of those classes.</p>
+<p>Each Hindu goes to a temple on his own account, and makes his offering for himself, not ‘ for the welfare and happiness of all beings’, as in the Buddhist formula.</p>
+<p>There may be a vast crowd round and in a Hindu temple, but there never is a congregation worshipping in unison.</p>
+<p>Hinduism knows no founder, and recognizes no dominating human personality like Gautama Buddha, or even Mahavira.</p>
+<p>The Hindu, although obliged to utilize the services of Brahmans for ceremonial purposes, deals with his gods directly, not through any prophet.</p>
+<p>Hence Hindu sacred buildings (and only sacred edifices have survived from ancient times) are all temples, and the decorative art of those temples concerns itself with the gods, not at all with men.</p>
+<p>The human sympathy evoked by the veneration offered to a great human teacher is wanting, and the art expressive of the worshipper’s devotion loses all touch with the facts of this mortal life.</p>
+<p>It would be easy to extend this introductory essay by the discussion of many Conclusion. topics which have been left unnoticed, but it is better to allow the illustrations in the following chapters to speak for themselves and gradually effect their purpose of eliciting an instructed opinion on the meaning and value of Fine A rt in India and Ceylon.</p>
+<p>During the last few years Indian-born students have become keenly alive to the interest of the ancient political history of the land of their birth, and have proved their capacity for scientific historical research.</p>
+<p>Perhaps this book may do something to arouse like interest in the story and achievements of Indian art, and may induce my Indian readers to agree with the London artists whose eloquent protest has been quoted, that ‘ the existence of a distinct, a potent, and a living tradition of art is a priceless possession to the Indian people, and one which they, and all who admire and respect their achievements in this field, ought to guard with the utmost reverence and love ’.</p>
+<p>BIBLIO G R A P H IC A L NOTE. ]Iaindkon, M.-vurice— TJA t ! Indien (8vo, 314 remarkable excellence; Essays o?t Indian A rt, Tnpp., Paris, 1898), a small, wretchedly illustrated</p>
+<p>(Madras, Natesan&amp; Co., N .D ., handbook, is the only work professing to deal with</p>
+<p>.? 1909), reprinted from sundry magazines; and by Indian Art as a whole.</p>
+<p>It essays to treat of archi-</p>
+<p>C oomakaswamy, Dr. A. K.— in numerous scattered tecture and the industrial arts, as well as painting essays and pamphlets, which include The Aims o f</p>
+<p>Indian Nr/ and The Influence o f Greek on Indian and sculpture.</p>
+<p>L e Box, G ustave— Les Monuments de I'Inde (large 4to, Paris, 1893) is a splendidly</p>
+<p>A rt (both issued from Essex House Press, 1908). illustrated work, containing acute general criticism.</p>
+<p>The same author’s valuable treatise. M ediaeval</p>
+<p>Sinhalese A rt (4to, Essex House Press, 1908), in- The novel views on the subject are voiced by Havell, Ek B.—Indian Sculplure and Painting eludes some general criticism.</p>
+<p>F ergus.son’s works (large 8vo, London, Murray, 1908), a well-written and other special treatises will be cited in subsequent polemical work of great interest, with illustrations of chapters.</p>
+<p><em>Scan pages 26–31 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_History_of_Fine_Art_in_India_and_Ceylon:_From.../nid=2723323">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p26-1">
+<p>Iij&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>‘ Vehicle ’ (Skr. ya&gt;ia, Gk. ox'?/-i“) originally</p>
+<p>The word also meant a cart, meant a boat or raft to cany the worshipper across&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Jain, not the Sanskrit ‘ Jaina , is the vernacular the sea of phenomenal existence to the haven of</p>
+<p>and Blnglish form of the word, salvation, variously figured as nirvana, mohsha, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="abbreviations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ABBREVIATIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ABBREVIATIONS
+</div>
+</div>
+</a>
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
